@@ -5,7 +5,7 @@
 import fs from "node:fs"
 import http from "node:http"
 import path from "node:path"
-import { chromium } from "playwright"
+import { launch } from "./browser.mjs"
 
 const dist = path.resolve(import.meta.dirname, "../dist")
 const server = http.createServer((req, res) => {
@@ -18,7 +18,7 @@ const server = http.createServer((req, res) => {
 })
 await new Promise((ok) => server.listen(0, "127.0.0.1", ok))
 const base = `http://127.0.0.1:${server.address().port}`
-const browser = await chromium.launch()
+const browser = await launch()
 let failed = 0
 const check = (ok, what) => { console.log(`  ${ok ? "ok  " : "FAIL"} ${what}`); if (!ok) failed++ }
 const focusInfo = (page) => page.evaluate(() => {

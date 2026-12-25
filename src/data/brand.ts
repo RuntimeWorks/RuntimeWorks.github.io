@@ -104,9 +104,23 @@ export const products: Product[] = [
     href: "/meal-planner/",
     cta: "Product overview",
   },
+  // Last, and only a card: it leads out to its own site under its own name, so nothing about puzzles sits among the
+  // business pages (founder, 2026-12-25: this site is for serious businesses; puzzles go in the B2C digital products).
+  {
+    id: "puzzles",
+    name: "Boldsand Puzzles",
+    group: "consumer",
+    status: "Live",
+    category: "Large-print puzzles to solve or print",
+    summary: "Word searches and logic puzzles, free to solve on the page or print, with makers for your own word searches, crosswords and sudoku sheets.",
+    audience: "People who like puzzles, and the families, teachers and activity teams who print them",
+    href: "https://puzzles.boldsand.com/",
+    cta: "Visit puzzles.boldsand.com",
+    external: true,
+  },
 ]
 
 export const groups: Record<Group, { title: string; label: string }> = {
   business: { title: "Business software", label: "Business software" },
-  consumer: { title: "Consumer apps", label: "Apps" },
+  consumer: { title: "Digital products", label: "Digital products" },
 }

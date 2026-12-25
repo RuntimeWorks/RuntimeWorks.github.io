@@ -8,7 +8,7 @@ import fs from "node:fs"
 import http from "node:http"
 import path from "node:path"
 import zlib from "node:zlib"
-import { chromium } from "playwright"
+import { launch } from "./browser.mjs"
 import { pages as legacyPages } from "./legacy.mjs"
 
 const root = path.resolve(import.meta.dirname, "..")
@@ -78,7 +78,7 @@ const server = http.createServer((req, res) => {
 })
 await new Promise((ok) => server.listen(0, "127.0.0.1", ok))
 const base = `http://127.0.0.1:${server.address().port}`
-const browser = await chromium.launch()
+const browser = await launch()
 
 async function gate(u, scheme, width) {
   const page = await browser.newPage({ colorScheme: scheme, reducedMotion: "reduce", viewport: { width, height: 900 } })

@@ -3,14 +3,14 @@
 // first screens (src/assets/products/sheets-converter.png, purchaserow.png, 1280 x 800 at 2x); these three use the navy
 // opening band of their page here, centred on a navy field at the same 16:10 size. Run after a page's opening changes:
 // npm run build, node scripts/serve.mjs, then npm run covers.
-import { chromium } from "playwright"
+import { launch } from "./browser.mjs"
 import sharp from "sharp"
 import { brand } from "../src/data/brand.ts"
 
 const base = process.env.BASE ?? "http://127.0.0.1:3633"
 const pages = ["food-safety", "dental-logbook", "meal-planner"]
 const [W, H, scale] = [1280, 800, 2]
-const browser = await chromium.launch()
+const browser = await launch()
 const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: scale, colorScheme: "light", reducedMotion: "reduce" })
 for (const p of pages) {
   await page.goto(`${base}/${p}/`, { waitUntil: "networkidle" })

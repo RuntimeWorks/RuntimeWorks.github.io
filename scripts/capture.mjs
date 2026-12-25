@@ -2,10 +2,10 @@
 // Optional CLICK=<button name> presses one button first (for example a cookie choice); ELEMENT=<selector> photographs that element instead of the screen;
 // PRINT=1 (RES=<dpi>, default 110) prints the page's sheet the way its Print button does (Chromium PDF, the page's own @page size) and turns
 // page 1 into the PNG with Poppler's pdftoppm, so a log is shown as the sheet a visitor prints. Light scheme, reduced motion, 2x pixels. Used for Sheets Converter (live site) and PurchaseRow (its built site).
-import { chromium } from "playwright"
+import { launch } from "./browser.mjs"
 import { execFileSync } from "node:child_process"
 const [url, out, w = "1280", h = "800", hide] = process.argv.slice(2)
-const browser = await chromium.launch()
+const browser = await launch()
 const page = await browser.newPage({ viewport: { width: +w, height: +h }, deviceScaleFactor: 2, colorScheme: "light", reducedMotion: "reduce" })
 await page.goto(url, { waitUntil: "networkidle" })
 if (process.env.CLICK) await page.getByRole("button", { name: process.env.CLICK }).click()

@@ -15,7 +15,7 @@ const business = products.filter((p) => p.group === "business")
 const consumer = products.filter((p) => p.group === "consumer")
 const lanes = [
   { group: "business" as const, tag: "B2B", note: "For small businesses and professional offices.", items: business },
-  { group: "consumer" as const, tag: "B2C", note: "For households, on iPhone and Android.", items: consumer },
+  { group: "consumer" as const, tag: "B2C", note: "For people at home.", items: consumer },
 ]
 
 const jsonLd = {
@@ -30,7 +30,8 @@ const jsonLd = {
   telephone: brand.phone.tel,
   foundingDate: brand.incorporated.iso,
   address: { "@type": "PostalAddress", streetAddress: brand.address.street, addressLocality: brand.address.city, addressRegion: brand.address.region, postalCode: brand.address.postal, addressCountry: brand.address.country },
-  makesOffer: products.map((p) => ({
+  // Software only: the puzzle site describes itself.
+  makesOffer: products.filter((p) => p.id !== "puzzles").map((p) => ({
     "@type": "Offer",
     itemOffered: { "@type": "SoftwareApplication", name: p.name, url: new URL(p.href, brand.url).href, applicationCategory: p.group === "business" ? "BusinessApplication" : "LifestyleApplication", description: p.summary },
   })),
