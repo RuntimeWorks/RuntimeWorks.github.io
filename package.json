@@ -13,11 +13,12 @@
     "astro": "astro",
     "typecheck": "astro check",
     "test": "vitest run",
+    "place": "placecheck dist --widths 320,375,768,1280 --theme both",
     "gates": "node scripts/check.mjs",
     "parity": "node scripts/parity.mjs",
     "validate": "html-validate \"dist/**/*.html\"",
     "keyboard": "node scripts/keyboard.mjs",
-    "check": "npm run typecheck && npm run test && npm run build && npm run validate && npm run parity && npm run keyboard && npm run gates && npm run research",
+    "check": "npm run typecheck && npm run test && npm run build && npm run validate && npm run parity && npm run keyboard && npm run gates && npm run place && npm run research",
     "covers": "tsx scripts/covers.mjs",
     "research": "node scripts/research-gates.mjs"
   },
