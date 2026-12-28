@@ -15,7 +15,7 @@ export const productImages: Record<string, { src: ImageMetadata; alt: string }> 
   "sheets-converter": { src: sheets, alt: "The Sheets Converter home page: “Bank statements to Excel”, an upload box and the line “checked against the printed balances”." },
   purchaserow: { src: purchaserow, alt: "The PurchaseRow site: “EDI for small suppliers who sell to big retailers”, with one line of a retailer’s order read in plain words." },
   "food-safety": { src: foodSafety, alt: "The Food Safety Logbook page: “Records ready for your inspector, every shift”, beside the owner’s dashboard with sample data." },
-  "dental-logbook": { src: dental, alt: "The Dental Logbook page: “Sterilization records done properly, found in seconds”, beside a summary of the product: in development, a free pilot for dental offices." },
+  "dental-logbook": { src: dental, alt: "The Dental Logbook page: “Sterilization records done properly, found in seconds”, beside the app’s Today page: one sterilizer ready, one locked after a failed spore test." },
   "meal-planner": { src: meal, alt: "The meal planner page: “A week of meals, planned to your budget”, beside the app’s icon." },
   puzzles: { src: puzzles, alt: "A printed large-print word search called A crate of citrus, five of its words ringed in red pencil, on a green desk beside the name Boldsand Puzzles." },
 }

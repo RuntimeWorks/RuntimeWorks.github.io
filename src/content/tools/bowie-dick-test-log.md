@@ -2,7 +2,7 @@
 title: "Free Daily Bowie-Dick (Air-Removal) Test Log for Pre-Vacuum Sterilizers · Boldsand"
 description: "A free, printable daily Bowie-Dick (air-removal) test log for pre-vacuum sterilizers in US dental offices. 15 rows on US Letter. Type on screen or write by hand. Nothing stored."
 legacy: "/tools/bowie-dick-test-log/"
-cta: {"heading":"Want this done for you?","text":"Dental Logbook is in development. Join the free pilot. All free tools","link":"Join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Free daily Bowie-Dick (air-removal) test log for pre-vacuum sterilizers"
 kicker: "Free tool · Dental sterilizer records"
 lead: ["Made for <strong>dental offices in the United States</strong> that run pre-vacuum steam sterilizers, this daily test log is <strong>free</strong> to print and free to type into."]

@@ -2,7 +2,7 @@
 title: "Free implant load log (spore test and release record) · Boldsand"
 description: "A free printable implant load log for US dental offices: one row for every load with implantable items, its spore test and result, and the date the items were released."
 legacy: "/tools/implant-load-log/"
-cta: {"heading":"Want this done for you?","text":"","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Free implant load log (spore test and release record)"
 kicker: "Free tool · Dental offices · United States"
 answer: ["An implant load log records every sterilizer load that contains implantable items on one row: what the load held, its spore test and result, and the date the items were released.","This one is a free sheet for US dental offices: type into it before you print, or print it blank and write it in by hand; nothing you type is stored or sent."]

@@ -2,7 +2,7 @@
 title: "Spore test calendar 2027 (free, printable) | Boldsand"
 description: "Free printable 2027 spore test calendar for dental sterilizers: one box per week, the control from the same lot, implant loads, and a Florida sheet with use time."
 legacy: "/tools/spore-test-calendar/"
-cta: {"heading":"Want this done for you?","text":"Dental Logbook is being built to keep these records for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Weekly spore test calendar for 2027"
 kicker: "Free tool · Dental offices · United States"
 byline: "A free printable from Boldsand Software Inc."

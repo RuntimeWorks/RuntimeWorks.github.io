@@ -2,7 +2,7 @@
 title: "Does OSHA require spore testing? OSHA, CDC and your state | Boldsand"
 description: "No: OSHA's bloodborne pathogens rule (29 CFR 1910.1030) does not cover spore testing. The weekly test is CDC's, binding where your state adopts it."
 legacy: "/guides/does-osha-require-spore-testing/"
-cta: {"heading":"Records for these tests, without the binder","text":"Dental Logbook is being built to keep these records in one place for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Records for these tests, without the binder"}
 heading: "Does OSHA require spore testing in dental offices?"
 kicker: "Dental sterilizer monitoring · United States"
 answer: ["<b>No — OSHA's bloodborne pathogens standard, 29 CFR 1910.1030, does not address sterilizer monitoring and says nothing about spore tests (OSHA, 29 CFR 1910.1030).</b>","<b>The weekly spore test is the CDC's recommendation, and it binds your office only where your state adopts CDC guidance or writes its own rule (CDC, 2003 dental infection-control guidelines).</b>"]
@@ -53,4 +53,4 @@ What OSHA requires records of is that training: the dates of the sessions, what 
 
 For the spore tests themselves, none of the rules quoted on this page says what a record must contain. On that, these sources are silent.
 
-A good spore test record names the sterilizer, the date, the indicator and its matching control, and the result. Dental Logbook is being built to keep those records in one place for US dental offices.
+A good spore test record names the sterilizer, the date, the indicator and its matching control, and the result. Dental Logbook keeps those records in one place for US dental offices.

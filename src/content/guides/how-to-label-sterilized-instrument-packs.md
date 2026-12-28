@@ -2,7 +2,7 @@
 title: "How to Label Sterilized Instrument Packs in a Dental Office · Boldsand"
 description: "The four things to write on every sterilized instrument pack — sterilizer used, load number, date, and an expiration date if one applies — and the load record that keeps each pack traceable."
 legacy: "/guides/how-to-label-sterilized-instrument-packs/"
-cta: {"heading":"","text":"Dental Logbook Dental Logbook keeps the pack label and the load record together, with the same load number on both. All guides","link":"Dental Logbook is in development: join the free pilot"}
+cta: {}
 heading: "How to label sterilized instrument packs in a dental office"
 kicker: "Guides · Dental offices"
 lead: ["Write <strong>four things</strong> on every sterilized pack: the sterilizer used, the cycle or load number, the date of sterilization, and, if one applies, the expiration date (CDC, Summary of Infection Prevention Practices in Dental Settings, 2016). Put them on the outside of the packaging, so you can find and pull the right packs if a sterilizer ever fails (CDC, 2003 dental infection-control guidelines).","Published October 6, 2026 · Boldsand Software Inc."]

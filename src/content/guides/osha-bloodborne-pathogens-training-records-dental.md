@@ -59,10 +59,10 @@ This page does not cover exposure follow-up, which can include identification an
 
 The sharps injury log applies to employers who are required to keep a log of occupational injuries and illnesses; offices of dentists are listed as partially exempt, so a dental office does not need to keep OSHA injury and illness records unless the government asks it to keep the records (OSHA bloodborne pathogens standard, 29 CFR 1910.1030; OSHA injury and illness recordkeeping rules, 29 CFR part 1904).
 
-## What Dental Logbook will do
+## What Dental Logbook does
 
-Dental Logbook is in development. It will keep one training record per session with the four items above, remind the office before the next annual training is due, and export the records as a file whenever someone asks for them.
+Dental Logbook keeps one training record per session with the four items above, reminds the office before the next annual training is due, and gives you the records as a file whenever someone asks for them.
 
-It will not store employee medical records, and it will not store anything about patients.
+It can keep two health facts about staff, the hepatitis B vaccine and a TB test. Only managers and that person see them, and the link you send an inspector leaves them out. It stores nothing about patients.
 
 This page is not legal advice; check your state board's current rules.

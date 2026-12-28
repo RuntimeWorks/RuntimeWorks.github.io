@@ -49,7 +49,7 @@ const isTool = entry.collection === "tools"
     </div>
 
     {d.note && <p data-page-foot class="mt-10 max-w-measure text-sm text-gray-11">{d.note}</p>}
-    <DentalPilot heading={d.cta?.heading} text={d.cta?.text} link={d.cta?.link} />
+    <DentalPilot heading={d.cta?.heading} />
   </article>
   {isTool && <script>import "../scripts/print"</script>}
 </Base>

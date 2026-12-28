@@ -34,7 +34,7 @@ const page = z.object({
   facts: z.array(z.string()).optional(),
   answer: z.array(z.string()).optional(),
   note: z.string().optional(),
-  cta: z.object({ heading: z.string(), text: z.string(), link: z.string() }).optional(),
+  cta: z.object({ heading: z.string().optional() }).optional(),
   sheets: z.array(sheet).optional(),
 })
 

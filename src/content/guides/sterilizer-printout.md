@@ -2,7 +2,7 @@
 title: "Sterilizer printouts: what to check and record each load | Boldsand"
 description: "What to check on every sterilizer load: time, temperature and pressure, the indicator results, what within the manufacturer's parameters means, and what a failed reading means for the load."
 legacy: "/guides/sterilizer-printout/"
-cta: {"heading":"Dental Logbook is in development: join the free pilot","text":"Dental Logbook is a record-keeping app for dental sterilizers: every load with its readings and its indicators, spore tests and air-removal tests, kept in one place.","link":"Join the free pilot"}
+cta: {"heading":"Keep these records in one place"}
 heading: "Checking time, temperature and pressure on every load"
 kicker: "Guide for dental office managers · United States"
 byline: "Boldsand Software Inc. · October 6, 2026"

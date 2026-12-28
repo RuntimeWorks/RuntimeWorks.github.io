@@ -2,7 +2,7 @@
 title: "New Jersey dental sterilization rules: spore tests and records · Boldsand"
 description: "New Jersey's dental board sets no sterilizer schedule of its own: its rule adopts CDC dental infection-control practices. What that means for spore tests, implant loads, failed tests and your records."
 legacy: "/states/new-jersey/"
-cta: {"heading":"Spore tests, loads, failures and records in one log your office can actually keep.","text":"Dental Logbook · in development It is being built around the record rules on this page. The first offices shape it, at no cost during the pilot. All states","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Spore tests, loads, failures and records in one log your office can actually keep."}
 heading: "New Jersey dental sterilization rules: what to test, record and keep"
 kicker: "State rules · New Jersey · Dental offices"
 lead: ["<b>New Jersey’s dental board sets no sterilizer-testing schedule of its own.</b> Its rule tells dental offices to follow CDC’s infection-control practices for dentistry, incorporated by reference “as amended and supplemented” <span>(New Jersey rule 13:30-8.5(a)2)</span>, so the schedule that reaches your office is CDC’s: a spore test on every sterilizer at least weekly with a matching control, and a biological indicator in every load that contains an implantable device <span>(CDC, 2003 dental infection-control guidelines)</span>.","Every sentence on this page that states a rule ends with its source. Where New Jersey’s own text is silent, the page says so plainly, then gives what the CDC guidance says."]

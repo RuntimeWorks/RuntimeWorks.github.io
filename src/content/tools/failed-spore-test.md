@@ -2,7 +2,7 @@
 title: "Failed Spore Test Record for Dental Offices · Boldsand"
 description: "A free printable record for US dental offices: what CDC guidance says after a positive spore test, and a log for the repeat test, recalled loads, service, requalification and return to service."
 legacy: "/tools/failed-spore-test/"
-cta: {"heading":"Want this done for you?","text":"Dental Logbook is in development. All free tools","link":"Join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "What to do when a dental spore test fails, with a printable record"
 kicker: "Free tool · Dental offices in the United States"
 lead: ["For dental offices in the United States: a free record of what happens after a positive spore test, ready to print and fill in."]

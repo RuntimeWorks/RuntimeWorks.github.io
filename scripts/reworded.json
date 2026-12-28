@@ -100,5 +100,14 @@
   ["Silent. The Florida rows quoted on this page set intervals and use time; they do not mention implant loads.", "/tools/spore-test-calendar/"],
   ["Silent. The Florida rows quoted on this page do not mention a control.", "/tools/spore-test-calendar/"],
   ["Silent. The CDC rows quoted on this page do not count use time.", "/tools/spore-test-calendar/"],
-  ["The Florida rows quoted here do not mention implant loads. The implant box on both sheets follows CDC's recommendation (CDC, 2003 dental infection-control guidelines).", "/tools/spore-test-calendar/"]
+  ["The Florida rows quoted here do not mention implant loads. The implant box on both sheets follows CDC's recommendation (CDC, 2003 dental infection-control guidelines).", "/tools/spore-test-calendar/"],
+  ["Dental Logbook is being built so that these items live on one record per load: the readings, whether the internal indicators all passed and how many failed, who ran the cycle, and the outcome of the load. A good log also keeps what was done about a failed load next to the load itself.", "/guides/chemical-indicators-inside-and-outside-the-pack/"],
+  ["A good spore test record names the sterilizer, the date, the indicator and its matching control, and the result. Dental Logbook is being built to keep those records in one place for US dental offices.", "/guides/does-osha-require-spore-testing/"],
+  ["Dental Logbook is in development. It will keep one training record per session with the four items above, remind the office before each person's next annual session is due, and export the records as a file when someone asks for them. It will not store employee medical records, and it will not store anything about patients.", "/guides/osha-bloodborne-pathogens-training-frequency/"],
+  ["What Dental Logbook will do", "/guides/osha-bloodborne-pathogens-training-records-dental/"],
+  ["Dental Logbook is in development. It will keep one training record per session with the four items above, remind the office before the next annual training is due, and export the records as a file whenever someone asks for them.", "/guides/osha-bloodborne-pathogens-training-records-dental/"],
+  ["It will not store employee medical records, and it will not store anything about patients.", "/guides/osha-bloodborne-pathogens-training-records-dental/"],
+  ["Dental Logbook will not store patient names or anything else about patients. It will not store employee medical records either.", "/guides/sharps-injury-log/"],
+  ["What Dental Logbook will do", "/guides/sharps-injury-log/"],
+  ["Dental Logbook is in development. It will keep a sharps injury log as its own record: one entry per injury, no patient names, no employee medical records, exportable whenever the office asks for it.", "/guides/sharps-injury-log/"]
 ]

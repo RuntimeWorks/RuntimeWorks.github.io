@@ -2,7 +2,7 @@
 title: "Free chemical indicator failure and reprocessing log · Boldsand"
 description: "Free printable log for US dental offices: one row for each failed chemical or mechanical indicator, the packs held, the load they were reprocessed as and the cause found."
 legacy: "/tools/chemical-indicator-failure-log/"
-cta: {"heading":"Want this done for you?","text":"","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Free chemical indicator failure and reprocessing log"
 kicker: "Free tool · Dental offices · United States"
 note: "This page is not legal advice; check your state board's current rules."

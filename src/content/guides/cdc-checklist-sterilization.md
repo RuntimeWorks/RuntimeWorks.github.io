@@ -2,7 +2,7 @@
 title: "CDC dental infection prevention checklist: sterilization items | Boldsand"
 description: "CDC checklist items II.6.G, H, J, K and N quoted word for word, the log that proves each one, and how the direct-observation self-assessment works."
 legacy: "/guides/cdc-checklist-sterilization/"
-cta: {"heading":"Records for these items, without the binder","text":"Dental Logbook is being built to keep these records in one place for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Records for these items, without the binder"}
 heading: "CDC's sterilization checklist items and the records that prove them"
 kicker: "Dental sterilizer monitoring · United States"
 answer: ["<b>CDC's infection prevention checklist for dental settings lists five sterilization items in section II.6 — II.6.G, II.6.H, II.6.J, II.6.K and II.6.N — and this page quotes all five word for word</b> (CDC, infection prevention checklist for dental settings).","For each item you get CDC's own line, the log that proves it, and how CDC wants the assessment done."]

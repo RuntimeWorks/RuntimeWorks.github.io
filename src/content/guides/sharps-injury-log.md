@@ -72,7 +72,7 @@ Keep patient identities out of the logbook. When an exposure follow-up needs to 
 
 If an office needs to trace who was treated, it does that in its own patient chart. A good log carries the incident, not the people.
 
-Dental Logbook will not store patient names or anything else about patients. It will not store employee medical records either.
+Dental Logbook stores no patient names and nothing else about patients. It can keep two health facts about staff, the hepatitis B vaccine and a TB test, seen only by managers and that person.
 
 ## Check your state plan
 
@@ -80,9 +80,9 @@ This page is built from federal sources. It covers no state-plan rules, so it ca
 
 If your office works under a state OSHA plan, check your state plan’s current rules before you act on anything here. The same goes for any state board rule that touches injury records.
 
-## What Dental Logbook will do
+## What Dental Logbook does
 
-Dental Logbook is in development. It will keep a sharps injury log as its own record: one entry per injury, no patient names, no employee medical records, exportable whenever the office asks for it.
+Dental Logbook keeps a sharps injury log as its own record: one entry per injury, no patient names, and no staff names in the log an inspector sees. You can take it out as a file at any time.
 
 It will not tell anyone that they comply with anything. It keeps records; the judgment stays with the office.
 

@@ -2,7 +2,7 @@
 title: "Free dental sterilizer register (every unit, one sheet) · Boldsand"
 description: "A free printable register for US dental offices: one sheet listing every sterilizer, its label, type, manufacturer, model, serial number, cycle types and qualification date."
 legacy: "/tools/sterilizer-register/"
-cta: {"heading":"Want this done for you?","text":"","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Free dental sterilizer register (every unit, one sheet)"
 kicker: "Free tool · Dental offices · United States"
 note: "This template helps you keep records. It is not legal advice; check your state board's current rules. This page is not legal advice; check your state board's current rules."

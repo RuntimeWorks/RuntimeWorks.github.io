@@ -1,5 +1,6 @@
 ---
-// Dental Logbook. Every sentence is the live page's (2026-10-29); the layout is the shared product sections.
+// Dental Logbook. Written again on 2026-12-28: the app works, so the page says what it does today and lets anybody try it.
+// /dental-logbook/try/ is the app's own sample office (`npm run build:try` in ~/dental-logbook, copied to public/). It runs in the reader's browser alone.
 import Base from "../../layouts/Base.astro"
 import Hero from "../../components/product/Hero.astro"
 import Section from "../../components/product/Section.astro"
@@ -9,79 +10,76 @@ import Faq from "../../components/product/Faq.astro"
 import Shot from "../../components/product/Shot.astro"
 import Button from "../../components/Button.astro"
 import { brand } from "../../data/brand"
-import today from "../../assets/dental/dental-today.webp"
+import today from "../../assets/dental/app-today.webp"
+import failed from "../../assets/dental/app-failed-test.webp"
+import binder from "../../assets/dental/app-binder.webp"
 import sporeLog from "../../assets/dental/tool-spore-test-log.png"
 import loadLog from "../../assets/dental/tool-sterilizer-load-log.png"
 import failedLog from "../../assets/dental/tool-failed-spore-test.png"
 
 const pilot = `mailto:${brand.email}?subject=${encodeURIComponent("Dental Logbook pilot")}`
-const summary = [["Product", "Dental Logbook"], ["Stage", "In development"], ["Pilot", "Free, for dental offices"], ["Regions", "United States first, then Canada (Ontario)"], ["Patient data", "Designed to store none"], ["Company", brand.legalName]]
-const keeps = ["Sterilizer loads", "Spore tests", "Bowie-Dick tests", "Implant loads", "Waterline tests", "Ultrasonic & washer checks", "Amalgam separator inspections", "OSHA records", "Today list"]
+const sample = "/dental-logbook/try/"
+const keeps = ["Sterilizer loads", "Packs and labels", "Spore tests", "Air removal tests", "Implant loads", "Water line tests", "Ultrasonic and washer tests", "Amalgam separator", "X-ray checks", "Eyewash and fire safety", "Emergency kit, AED and oxygen", "Exposure incidents", "Staff training", "Written plans and documents"]
 const groups = [
   { title: "Sterilization", items: [
-    { title: "A register of every sterilizer", text: "Its type and the cycle types it runs, so every record points to the right machine." },
-    { title: "Per-load records", text: "Each load with its mechanical and chemical indicators, recorded as the load is done." },
-    { title: "Spore tests on schedule", text: "Weekly in the United States. In Ontario, each day the sterilizer is used and each cycle type." },
-    { title: "A guided response to a failed test", text: "A failed biological indicator starts a retest, quarantine and recall checklist, step by step." },
-    { title: "Daily Bowie-Dick tests", text: "For pre-vacuum sterilizers, as Ontario requires." },
-    { title: "Implant loads held", text: "An implant load is held until its biological indicator passes." },
+    { title: "Every load, as it is run", text: "A load number and labels before the cycle, the readings and indicators after it, then release or reject." },
+    { title: "Spore tests on schedule", text: "Weekly in the United States, with Florida’s hours of use counted. In Ontario, each day a sterilizer is used and for each cycle type." },
+    { title: "A failed test, step by step", text: "The sterilizer is locked and every load since the last pass is set aside. You see which packs were used and on which visit, then the cause, the repeat test, the repair and the sign-off." },
+    { title: "Implant loads held", text: "A load with an implant stays held until its spore test passes." },
+    { title: "Any pack traced both ways", text: "Scan or type a pack number to see its load and the spore tests before and after it." },
   ] },
-  { title: "Safety, water and equipment", items: [
-    { title: "Waterline test results", text: "Recorded against 500 CFU/mL for each dental unit." },
-    { title: "Ultrasonic cleaner and washer checks", text: "On a schedule you set, with the result and who checked." },
-    { title: "Amalgam separator inspections", text: "Inspections on a schedule, kept with the rest of your records." },
-    { title: "OSHA records", text: "Bloodborne pathogens and hazard communication: training, exposure control plan review and a safety data sheet index." },
+  { title: "The rest of the office", items: [
+    { title: "Water lines", text: "Each chair tested against 500 CFU/mL. Two failures in a row take the chair out of use." },
+    { title: "Equipment and safety checks", text: "Ultrasonic cleaner, amalgam separator, X-ray, eyewash, extinguishers, emergency kit, AED and oxygen, each on its own schedule." },
+    { title: "Staff", text: "Training, CPR, hepatitis B and licences, with a warning before one runs out." },
+    { title: "Exposure incidents", text: "Led step by step and kept private. The log an inspector sees has no names." },
   ] },
   { title: "How the records behave", items: [
-    { title: "A Today list", text: "What is due today, with overdue items clearly marked." },
-    { title: "Kept at least 10 years", text: "Corrections are added as new entries. Nothing is overwritten." },
-    { title: "No patient information", text: "Designed to store no patient information at all." },
-    { title: "Every requirement cites its source", text: "Built around CDC, OSHA and EPA guidance and Ontario’s RCDSO standards, with each requirement linking to where it comes from." },
+    { title: "A Today page", text: "What is late, what is due and what is done, for the whole office." },
+    { title: "Nothing is overwritten", text: "A correction is a new entry with a reason and a name. Late entries are marked as late." },
+    { title: "No patient information", text: "Packs are tied to a visit code. Names, birthdays and phone numbers are refused." },
+    { title: "A binder for the inspector", text: "Any dates you choose, printed or saved as a PDF or as spreadsheet files, with what is missing shown to you first." },
   ] },
 ]
 const faq = [
-  { q: "Is the Dental Logbook available now?", a: "No. It is in development. We are inviting dental offices to a free pilot, and pilot offices will be the first to use it." },
-  { q: "Does it store patient information?", a: "It is designed to store no patient information. It records sterilization and safety checks: machines, loads, tests and equipment. Nothing about patients." },
-  { q: "Will it guarantee we pass an inspection?", a: "No. No software can guarantee an inspection result. The Dental Logbook is being built around CDC, OSHA and EPA guidance and Ontario’s RCDSO standards, and every requirement will cite its source. Your regulator, your auditor and your infection-control program decide what your office must do." },
-  { q: "What happens when a spore test fails?", a: "Planned: the logbook starts a guided retest, quarantine and recall checklist. Each step is recorded as it happens, so the record is complete when someone asks for it." },
-  { q: "How long are records kept?", a: "Planned: records are kept at least 10 years. Corrections are added as new entries, so nothing is overwritten and the history stays honest." },
+  { q: "Is the Dental Logbook available now?", a: "The software works, and you can try all of it here with a sample office. Offices join through a free pilot, set up together with you." },
+  { q: "What happens to what I type in the sample office?", a: "It stays in your browser. The page sends nothing to us or to anyone else, and you can start the sample again at any time." },
+  { q: "Does it store patient information?", a: "No. It records machines, loads, tests, equipment and staff training. Packs are tied to a visit code from your own system, and names or birthdays are refused." },
+  { q: "Will it guarantee we pass an inspection?", a: "No. No software can guarantee an inspection result. Your regulator, your auditor and your infection-control program decide what your office must do. The logbook helps you do it on time and show it." },
+  { q: "What happens when a spore test fails?", a: "The sterilizer is locked, and every load since its last pass is set aside. The logbook then leads you through the cause, the repeat test, the repair and the packs to pull, and a manager signs at the end. You can go through a failed test in the sample office." },
+  { q: "How long are records kept?", a: "Nothing is deleted. A correction is added as a new entry beside the old one, and you can take all of your records out at any time." },
   { q: "Will this change how we work?", a: "It starts from the records your office keeps now and the requirements you already follow. The point is to record them properly and find them quickly, not to add new work." },
   { q: "Which offices is it for?", a: "Dental office managers and the staff who run the sterilizers, in the United States first, then Canada starting with Ontario. Elsewhere? Write to us and we will tell you when we are there." },
 ]
 ---
-<Base title="Dental Logbook for Dental Offices · Boldsand" description="Sterilization and safety records for dental offices: per-load records, spore tests and safety checks, with any record found in seconds when an inspector or auditor asks. In development. Dental offices are invited to a free pilot.">
-  <Hero name="Dental Logbook" promise="Sterilization records done properly, found in seconds." lead="Per-load records, spore tests, waterline tests and safety checks for dental office managers and the staff who run the sterilizers. One place for every record, ready when an inspector or auditor asks." status="In development" facts={["United States first, then Ontario", "Designed to store no patient information", "Built in Charlottetown, Canada"]}>
+<Base title="Dental Logbook for Dental Offices · Boldsand" description="Sterilization and safety records for dental offices: loads, spore tests, water lines and staff training, ready when an inspector asks. Try it now with a sample office, no sign-up.">
+  <Hero name="Dental Logbook" promise="Sterilization records done properly, found in seconds." lead="Loads, spore tests, water lines and safety checks for dental office managers and the staff who run the sterilizers. One place for every record, ready when an inspector or auditor asks." status="Pilot open" facts={["No sign-up to try it", "Stores no patient information", "Built in Charlottetown, Canada"]}>
     <Fragment slot="actions">
-      <Button href={pilot} variant="light">Join the free pilot</Button>
-      <Button href="#planned" variant="ghost">See what’s planned</Button>
+      <Button href={sample} variant="light">Try it with a sample office</Button>
+      <Button href="#pilot" variant="ghost">About the pilot</Button>
     </Fragment>
-    <div slot="visual" class="card p-6 shadow-frame sm:p-8">
-      <p class="font-medium text-gray-12">In development. We’re inviting dental offices to a free pilot.</p>
-      <dl class="mt-4 grid grid-cols-[auto_1fr] gap-x-6 gap-y-3 text-base">
-        {summary.map(([k, v]) => <><dt class="label pt-0.5 text-gray-11">{k}</dt><dd class="font-medium text-gray-12">{v}</dd></>)}
-      </dl>
-      <p class="mt-5 text-sm"><a href="/tools/" class="font-medium text-accent-11 underline underline-offset-4">Free printable logs for dental offices</a></p>
-    </div>
+    <Shot slot="visual" band src={today} href={sample} eager alt="The Dental Logbook’s Today page for a sample office: Autoclave A is ready, Autoclave B is locked after a failed spore test with 14 loads set aside, two staff trainings are late, and what is due today is listed below." caption="The Today page of the sample office. Open it and press anything." />
   </Hero>
 
-  <Section id="paper" title="Paper records compared" intro="None of this is about caring less. Binders in a busy dental office are easy to skip, easy to backfill and slow to search when someone asks for one record.">
+  <Section id="sample" title="A sample office to try" intro="Three months of made-up records, in your browser. Nothing you type leaves your computer.">
+    <div class="grid items-start gap-10 lg:grid-cols-2">
+      <Shot src={failed} href={`${sample}#/today`} alt="Autoclave B failed its spore test: 19 packs already used, 39 packs set aside and 14 loads since the last pass, then the steps to follow, starting with the cause, and the visit codes of the packs already used." caption="A sterilizer failed its spore test today. Press Continue and go through it." />
+      <Shot src={binder} href={`${sample}#/binder`} alt="The record binder for the sample office: four things an inspector would notice, then the binder’s cover and its chapters, with a tick or the number of missing records beside each." caption="Open the binder an inspector asks for, and print it." />
+    </div>
+  </Section>
+
+  <Section id="paper" title="Paper records compared" intro="None of this is about caring less. Binders in a busy dental office are easy to skip, easy to backfill and slow to search when someone asks for one record." tone="tint">
     <Compare
       before={{ label: "Today", title: "The binder", items: ["Load records filled in at the end of the day, in the same pen.", "A failed spore test is written down, but nothing shows the retest or what was pulled.", "Sterilizer logs, waterline results and OSHA training records in three different places.", "When an auditor asks for one record, someone digs through a shelf."] }}
-      after={{ label: "Planned", title: "Dental Logbook", items: ["Each load recorded when it happens, with its mechanical and chemical indicators.", "A failed biological indicator starts a guided retest, quarantine and recall checklist.", "Sterilization, waterline and OSHA records in one place.", "Any record found in seconds, then printed or exported for the person asking."] }}
+      after={{ label: "Instead", title: "Dental Logbook", items: ["Each load recorded when it happens, with its mechanical and chemical indicators.", "A failed spore test locks the sterilizer and leads to the retest, the packs and the sign-off.", "Sterilization, water and OSHA training records in one place.", "Any record found in seconds, then printed or saved for the person asking."] }}
     />
   </Section>
 
-  <Section id="keeps" title="Planned records" intro="Everything below is planned, not built yet. The pilot decides what we finish first." tone="tint">
-    <div class="grid items-start gap-10 lg:grid-cols-2">
-      <ul class="flex flex-wrap content-start gap-3">
-        {keeps.map((c) => <li class="rounded-full bg-surface shadow-card px-4 py-2 text-gray-12">{c}</li>)}
-      </ul>
-      <Shot src={today} alt="The Dental Logbook prototype’s Today screen for a sample office: 9 items on 3 sterilizers, 2 overdue, 2 due and 5 done, starting with Autoclave 1’s air-removal test and a load entry, both done." caption="The prototype’s Today screen, with sample data." />
-    </div>
-  </Section>
-
-  <Section id="planned" title="Planned features" intro="Written as plans, because they are plans. Nothing here is available yet, and every requirement will link to the guidance it comes from.">
-    <div class="grid gap-10 lg:grid-cols-3">
+  <Section id="keeps" title="Records it keeps">
+    <ul class="flex flex-wrap content-start gap-3">
+      {keeps.map((c) => <li class="rounded-full bg-surface shadow-card px-4 py-2 text-gray-12">{c}</li>)}
+    </ul>
+    <div class="mt-12 grid gap-10 lg:grid-cols-3">
       {groups.map((g) => (
         <div>
           <h3 class="heading text-lg text-gray-12">{g.title}</h3>
@@ -89,14 +87,13 @@ const faq = [
         </div>
       ))}
     </div>
-    <p class="mt-10 max-w-measure text-gray-11"><strong class="font-semibold text-gray-12">Why “planned”.</strong> The product is in development. We describe what it will do, not what it does today, so nobody sets up a compliance program around software that is not finished.</p>
   </Section>
 
   <Section id="regions" title="Regions served" intro="The rules differ between the two, so the schedules and the records differ too. Your regulator and your infection-control program decide what your office must do." tone="tint">
     <div class="grid gap-6 lg:grid-cols-2">
       <div class="card p-6 sm:p-8">
         <h3 class="heading text-xl text-gray-12">Dental offices in the United States</h3>
-        <p class="mt-2 text-gray-11">The first offices we are building for, with the checks and records that come up in US audits.</p>
+        <p class="mt-2 text-gray-11">The first offices we serve, with the checks and records that come up in US audits.</p>
         <Checklist class="mt-5" items={["Spore (biological indicator) tests every week", "OSHA bloodborne pathogens and hazard communication records", "Any record found in seconds when it is asked for"]} />
       </div>
       <div class="card p-6 sm:p-8">
@@ -107,10 +104,10 @@ const faq = [
     </div>
   </Section>
 
-  <Section id="pilot" title="Pilot program" intro="The Dental Logbook is being built now. We want dental offices to try it with their own sterilizers and tell us what is missing, so the product is shaped around a real sterilization room before it goes on sale.">
+  <Section id="pilot" title="Pilot program" intro="The software works. Before it goes on sale, we want dental offices to run it beside their own sterilizers and tell us what is missing.">
     <div class="grid items-start gap-8 lg:grid-cols-2">
       <div>
-        <Checklist items={["Your sterilizers, cycle types and test schedules set up with you.", "The record formats reviewed with you before we finalize them.", "Your records stay yours. Export everything, any time.", "A direct line to the person building it. No ticket queue."]} />
+        <Checklist items={["Your sterilizers, cycle types and test schedules set up with you.", "Your records stay yours. Export everything, any time.", "A direct line to the person building it. No ticket queue."]} />
         <div class="mt-8"><Button href={pilot}>Join the free pilot</Button></div>
       </div>
       <ol class="grid gap-3 card p-6 sm:p-8">
@@ -121,7 +118,7 @@ const faq = [
     </div>
   </Section>
 
-  <Section id="free-logs" title="Free printable logs" intro="While the logbook is built, the sheets in our library are free. Fill them in on screen or by hand. Nothing you type is saved or sent." tone="tint">
+  <Section id="free-logs" title="Free printable logs" intro="Prefer paper? The sheets in our library are free. Fill them in on screen or by hand. Nothing you type is saved or sent." tone="tint">
     <div class="grid items-start gap-10 md:grid-cols-2 lg:grid-cols-3">
       <Shot src={sporeLog} href="/tools/spore-test-log/" sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw" alt="The spore test (BI) log as it prints on US Letter, landscape: office, sterilizer and month at the top, then rows for the date placed, sterilizer, cycle type, load, BI product and lot, control, date read, result, who read it and the action if it failed." caption="Spore test (BI) log" />
       <Shot src={loadLog} href="/tools/sterilizer-load-log/" sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw" alt="The sterilizer load log as it prints on US Letter, landscape: one row per cycle with the date, start time, load number, cycle type, contents, temperature, pressure, exposure time, indicator results, operator and outcome." caption="Sterilizer load log" />

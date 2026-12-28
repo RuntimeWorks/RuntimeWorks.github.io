@@ -2,7 +2,7 @@
 title: "How long must a dental office keep sterilization records? · Boldsand"
 description: "What CDC and five state boards say about keeping dental sterilization records, what to record for each load, and how long to keep the log."
 legacy: "/guides/how-long-to-keep-sterilization-records/"
-cta: {"heading":"A sterilizer logbook, built from these sources.","text":"Dental Logbook records each load, spore test and air-removal test, and keeps the log for you. Pilot members shape what it records and use it free while it is in development. All guides","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"A sterilizer logbook for your office"}
 heading: "How long must a dental office keep sterilization records?"
 kicker: "Guide · Sterilizer records · US dental offices"
 byline: "Boldsand Software Inc. · October 6, 2026"

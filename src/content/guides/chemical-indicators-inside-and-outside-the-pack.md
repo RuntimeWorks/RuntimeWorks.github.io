@@ -2,7 +2,7 @@
 title: "Chemical indicators: inside, outside, and what a failed one means · Boldsand"
 description: "Where a chemical indicator goes in a dental instrument pack, when an external one is needed, what a failed indicator means for the load, and what to write down for every cycle."
 legacy: "/guides/chemical-indicators-inside-and-outside-the-pack/"
-cta: {"heading":"A record for every load, kept in one place","text":"Dental Logbook Dental Logbook is a sterilizer log for dental offices, in development at Boldsand Software Inc. The pilot is free while we build it. All guides","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"A record for every load, kept in one place"}
 heading: "Chemical indicators: inside the pack, outside the pack, and what a failed one means"
 kicker: "Guides · Sterilization records"
 answer: ["In short","Put a chemical indicator inside every instrument package, and add an external indicator on the outside whenever the internal one cannot be seen from the outside <span>(CDC, 2003 dental infection-control guidelines)</span>. If the mechanical or chemical indicators show inadequate processing, do not use the instruments in that load until they have been reprocessed <span>(CDC, 2003 dental infection-control guidelines)</span>."]
@@ -41,7 +41,7 @@ None of this reaches a record unless someone writes it down. The sources name wh
 -   The mechanical check recorded for every sterilizer load <cite>(CDC, Best Practices for Sterilization Monitoring in Dental Settings)</cite>.
 -   The pack label: the sterilizer used, the cycle or load number, and the date of sterilization <cite>(CDC, Summary of Infection Prevention Practices in Dental Settings)</cite>.
 
-Dental Logbook is being built so that these items live on one record per load: the readings, whether the internal indicators all passed and how many failed, who ran the cycle, and the outcome of the load. A good log also keeps what was done about a failed load next to the load itself.
+Dental Logbook keeps these items on one record per load: the readings, whether the internal indicators all passed and how many failed, who ran the cycle, and the outcome of the load. A good log also keeps what was done about a failed load next to the load itself.
 
 ## Common questions
 

@@ -2,7 +2,7 @@
 title: "The Bowie-Dick test: which dental sterilizers need it, and how often · Boldsand"
 description: "Only pre-vacuum (dynamic air-removal) steam sterilizers need a Bowie-Dick air-removal test. CDC's two guidelines differ on how often: daily in an empty chamber, or periodically as the manufacturer says."
 legacy: "/guides/bowie-dick-test-who-needs-it/"
-cta: {"heading":"Your air-removal tests, spore tests and load records in one place.","text":"Dental Logbook We are building a sterilizer log for dental offices, and we are shaping it with the first practices that try it. All guides","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Your air-removal tests, spore tests and load records in one place."}
 heading: "The Bowie-Dick test: which dental sterilizers need it, and how often"
 kicker: "Guides · Dental sterilization"
 answer: ["The Bowie-Dick air-removal test is for pre-vacuum steam sterilizers — the dynamic-air-removal kind <span>(CDC, 2008 disinfection and sterilization guideline)</span>. Gravity-displacement units have no air-removal step for it to check.","How often you run it depends on which CDC guideline you follow: one says daily, in an empty chamber, while the earlier dental guidelines say periodically, as the manufacturer recommends <span>(CDC, 2008 disinfection and sterilization guideline; CDC, 2003 dental infection-control guidelines)</span>."]

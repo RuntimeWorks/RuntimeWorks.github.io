@@ -2,7 +2,7 @@
 title: "Failed chemical indicator or cycle reading: what to do | Boldsand"
 description: "What a failed chemical indicator or cycle reading means: which packs you hold, what gets reviewed, when the sterilizer goes out of service, and what to record."
 legacy: "/guides/failed-chemical-indicator/"
-cta: {"heading":"Dental Logbook is in development: join the free pilot","text":"Dental Logbook is a record-keeping app for dental sterilizers: every load with its readings and its indicators, spore tests and air-removal tests, kept in one place.","link":"Join the free pilot"}
+cta: {"heading":"Keep these records in one place"}
 heading: "When a chemical indicator or sterilizer reading fails"
 kicker: "Guide for dental office managers · United States"
 byline: "Boldsand Software Inc. · October 6, 2026"

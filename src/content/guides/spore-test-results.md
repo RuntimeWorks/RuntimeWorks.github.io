@@ -2,7 +2,7 @@
 title: "Spore test results: negative, positive or invalid | Boldsand"
 description: "How to read a spore test result: what negative, positive and invalid mean, why the control must grow before a result counts, and what to write down for each test."
 legacy: "/guides/spore-test-results/"
-cta: {"heading":"Keep every spore test result in one record","text":"Dental Logbook is being built to keep each spore test result with its control, lot and load, for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Keep every spore test result in one record"}
 heading: "How to read and record a spore test result"
 kicker: "Dental sterilizer monitoring · United States"
 byline: "Boldsand Software Inc. · Oct 6, 2026"

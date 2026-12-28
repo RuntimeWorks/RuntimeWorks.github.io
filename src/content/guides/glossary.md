@@ -2,7 +2,7 @@
 title: "Sterilization monitoring glossary for dental offices | Boldsand"
 description: "Twelve sterilization monitoring terms for dental offices, in one line each: biological indicator, control, chemical indicator, the Bowie-Dick test, load number, implant load, quarantine, requalification and Florida use time, each with its exact source wording and ID."
 legacy: "/guides/glossary/"
-cta: {"heading":"Terms on one page, records in one place","text":"Dental Logbook is being built to keep spore test results, controls, loads and failures in one record for US dental offices.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Terms on one page, records in one place"}
 heading: "Sterilization monitoring terms"
 kicker: "Dental sterilizer monitoring · United States"
 answer: ["Sterilization monitoring is the set of tests and readings that show whether a sterilizer did its job: a biological indicator (spore test) with its matching control, chemical indicators inside and outside each pack, the machine’s own readings, and, on pre-vacuum steam sterilizers, an air-removal test (CDC, 2003 dental and 2008 sterilization guidelines).","This glossary defines the twelve record terms in one line each, with the exact wording behind every line."]

@@ -2,7 +2,7 @@
 title: "Free sterilizer requalification record (after a failure or a repair) · Boldsand"
 description: "A free printable requalification record for US dental offices: the test cycles a sterilizer runs before it returns to service after a failure or a repair."
 legacy: "/tools/requalification-record/"
-cta: {"heading":"Dental Logbook is in development: join the free pilot","text":"","link":"Join the free pilot"}
+cta: {"heading":"Keep these records in one place"}
 heading: "Free sterilizer requalification record (after a failure or a repair)"
 kicker: "Free tool · Dental offices · United States"
 note: "This template helps you keep records. It is not legal advice; check your state board's current rules. This page is not legal advice; check your state board's current rules."

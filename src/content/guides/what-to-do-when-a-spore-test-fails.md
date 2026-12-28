@@ -2,7 +2,7 @@
 title: "What to do when a dental sterilizer fails a spore test · Boldsand"
 description: "The day a spore test comes back positive: stop the unit, repeat the test, decide what happens to the loads, and record every step."
 legacy: "/guides/what-to-do-when-a-spore-test-fails/"
-cta: {"heading":"Dental Logbook is in development: join the free pilot","text":"Dental Logbook is a record-keeping app for dental sterilizers: loads, spore tests, air-removal tests and the full failure trail, kept in one place. All guides","link":"Join the free pilot"}
+cta: {"heading":"Keep these records in one place"}
 heading: "What to do when a dental sterilizer fails a spore test"
 kicker: "Guide for dental office managers · United States"
 byline: "Boldsand Software Inc. · October 6, 2026"

@@ -2,7 +2,7 @@
 title: "CDC 2003 dental guidelines vs the 2008 sterilization guideline | Boldsand"
 description: "Where the 2003 dental guidelines, the 2016 summary and the 2008 sterilization guideline apply in a dental office, and which CDC text each state adopts."
 legacy: "/guides/cdc-2003-vs-2008-guidelines/"
-cta: {"heading":"Dental Logbook is in development: join the free pilot","text":"Dental Logbook is a record-keeping app for dental sterilizers: every load with its readings and its indicators, spore tests and air-removal tests, kept in one place.","link":"Join the free pilot"}
+cta: {"heading":"Keep these records in one place"}
 heading: "Which CDC sterilization guidance applies to a dental office?"
 kicker: "Guide for dental office managers · United States"
 byline: "Boldsand Software Inc. · Oct 6, 2026"

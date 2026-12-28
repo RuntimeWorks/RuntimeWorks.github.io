@@ -2,7 +2,7 @@
 title: "Unwrapped sterilization cycles: monitoring and records | Boldsand"
 description: "Mechanical and chemical indicators on every unwrapped cycle, no implantables without a wrap, the fields to log — and the one question these sources leave open."
 legacy: "/guides/unwrapped-sterilization/"
-cta: {"heading":"One record for every load, wrapped or not","text":"Dental Logbook Dental Logbook is a sterilizer log for dental offices, in development at Boldsand Software Inc. The pilot is free while we build it.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"One record for every load, wrapped or not"}
 heading: "Unwrapped instruments: what to monitor and record"
 kicker: "Guides · Sterilization records"
 answer: ["In short","Use mechanical and chemical indicators for each unwrapped sterilization cycle, and do not sterilize implantable devices unwrapped <span>(CDC, 2003 dental infection-control guidelines)</span>. Keep the same record for the cycle as for any other load <span>(CDC, 2008 disinfection and sterilization guideline)</span>, mark the load unwrapped in your log — and know that these sources never say how long unwrapped items keep."]

@@ -2,7 +2,7 @@
 title: "Pennsylvania dental sterilization rules · Boldsand"
 description: "What Pennsylvania requires for dental sterilizer records: spore tests, implant loads, per-cycle checks, and where CDC guidance applies instead."
 legacy: "/states/pennsylvania/"
-cta: {"heading":"The records above, kept as your team works.","text":"Boldsand Dental Logbook One entry per cycle, spore tests with their lot numbers, and the failure workflow written down as it happens. All states","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"The records above, kept as your team works."}
 heading: "Pennsylvania dental sterilization rules: what to test, record and keep"
 kicker: "Pennsylvania · Dental sterilizer records"
 answer: ["Pennsylvania’s dental rules set no spore-test schedule, no per-cycle checks and no record-keeping period for sterilizers; they make failing to follow the CDC’s current infection-control recommendations unprofessional conduct (Pennsylvania rule 33.211(a)(7)).","What reaches your office instead is <strong>CDC’s guidance</strong>: a spore test at least weekly and with every implant load (CDC, 2003 dental infection-control guidelines), and a record of every sterilizer cycle holding the mechanical, chemical and biological results (CDC/HICPAC, 2008 disinfection and sterilization guideline)."]

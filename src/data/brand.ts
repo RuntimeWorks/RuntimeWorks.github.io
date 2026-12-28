@@ -86,7 +86,7 @@ export const products: Product[] = [
     id: "dental-logbook",
     name: "Dental Logbook",
     group: "business",
-    status: "In development",
+    status: "Pilot open",
     category: "Sterilization and infection-control records",
     summary: "Sterilizer load records, spore tests and safety checks for dental offices, designed around CDC, OSHA and EPA guidance and Ontario’s RCDSO standards.",
     audience: "Dental offices in the United States, then Ontario",

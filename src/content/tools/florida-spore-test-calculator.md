@@ -2,7 +2,7 @@
 title: "Florida spore test due date: 40 hours or 30 days | Boldsand"
 description: "A free calculator for Florida dental offices: the earliest of the 7-day, 40-hour and 30-day spore test limits, with the formula and a worked example shown."
 legacy: "/tools/florida-spore-test-calculator/"
-cta: {"heading":"Want this done for you?","text":"Dental Logbook is in development. Join the free pilot.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "When is your next spore test due in Florida?"
 kicker: "Free tool · Florida dental offices"
 answer: ["Your next spore test is due at the earliest of three dates: 7 days after the last one (CDC, 2003 dental infection-control guidelines), 2,400 minutes of use for steam and chemical vapor sterilizers — 7,200 for dry heat and ethylene oxide (Florida rule 64B5-25.003) — and 30 days since the last one (Florida rule 64B5-25.003). Put in your sterilizer type, cycles a day, minutes a cycle and the date of the last test, and the calculator below shows the date and the arithmetic."]

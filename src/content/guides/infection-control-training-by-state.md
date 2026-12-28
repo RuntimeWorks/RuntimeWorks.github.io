@@ -2,7 +2,7 @@
 title: "Dental infection control training rules: NY, NJ, PA, GA | Boldsand"
 description: "The federal yearly training rule and the state CE clocks side by side: New York every four years attested at registration, New Jersey staff training plus two CE hours, Georgia two hours including waterlines, Pennsylvania none."
 legacy: "/guides/infection-control-training-by-state/"
-cta: {"heading":"","text":"Dental Logbook · free pilot Dental Logbook is being shaped around the records dental offices already keep. Or email deya@boldsand.com with the words “Dental Logbook pilot”.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {}
 heading: "Infection control training and CE requirements by state"
 kicker: "Guide · Dental offices in the United States"
 byline: "Boldsand Software Inc. · October 6, 2026"

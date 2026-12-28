@@ -1,0 +1,2 @@
+# The Dental Logbook itself, built in its own repository and checked there and by scripts/try-app.mjs.
+dist/dental-logbook/try/

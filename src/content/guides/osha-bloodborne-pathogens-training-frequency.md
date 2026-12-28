@@ -51,7 +51,7 @@ CDC adds that training records should be maintained according to state and feder
 
 Two pages on this site help with the record: a free [printable OSHA bloodborne pathogens training record](/tools/osha-training-record/) that holds these four items for one session, and a longer guide on [what an OSHA training record holds and how long to keep it](/guides/osha-bloodborne-pathogens-training-records-dental/).
 
-Dental Logbook is in development. It will keep one training record per session with the four items above, remind the office before each person's next annual session is due, and export the records as a file when someone asks for them. It will not store employee medical records, and it will not store anything about patients.
+Dental Logbook keeps one training record per session with the four items above, reminds the office before each person's next annual session is due, and gives you the records as a file when someone asks for them. It can keep two health facts about staff, the hepatitis B vaccine and a TB test. Only managers and that person see them, and the link you send an inspector leaves them out. It stores nothing about patients.
 
 ## Where the sources on this page are silent
 

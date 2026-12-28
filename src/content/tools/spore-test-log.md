@@ -2,7 +2,7 @@
 title: "Free dental sterilizer spore test (BI) log · Boldsand"
 description: "A free printable spore test (BI) log for US dental offices: one row per test, with the control from the same lot, the result and the action if it failed."
 legacy: "/tools/spore-test-log/"
-cta: {"heading":"Want this done for you?","text":"Dental Logbook is in development. Join the free pilot. All free tools","link":"Join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Free dental sterilizer spore test (BI) log"
 kicker: "Free tool · Dental offices · United States"
 note: "This template helps you keep records. It is not legal advice; check your state board's current rules."

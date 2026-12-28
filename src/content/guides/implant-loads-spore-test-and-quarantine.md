@@ -2,7 +2,7 @@
 title: "Implant loads: spore test, quarantine and emergencies · Boldsand"
 description: "A plain-language guide for US dental office managers: what a spore test does in an implant load, why the implant is held until the result, what an emergency changes, and what a good record shows."
 legacy: "/guides/implant-loads-spore-test-and-quarantine/"
-cta: {"heading":"The records part is what we are building.","text":"Load numbers, spore tests, held or released, and the reason when an implant goes out early — kept together, in one place, for US dental offices. All guides","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Keep these records in one place"}
 heading: "Implant loads: the spore test, quarantine and what to do in an emergency"
 kicker: "Guides · Sterilizer records"
 answer: ["Every sterilizer load that carries an implantable device gets a spore test, and the result is checked before the implant is used, whenever possible <span>(CDC, 2003 dental infection-control guidelines)</span>.","In an emergency, keeping implantable items in quarantine until the spore tests are known to be negative might be impossible <span>(CDC, 2003 dental infection-control guidelines)</span>."]

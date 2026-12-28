@@ -2,7 +2,7 @@
 title: "Spore testing a backup or part-time sterilizer | Boldsand"
 description: "Yes: the weekly spore test follows each sterilizer, not the schedule it runs. CDC sets no separate rule for part-time units, and Florida counts hours of use. Exact quotes with source IDs."
 legacy: "/guides/backup-sterilizer-spore-testing/"
-cta: {"heading":"Records for these tests, without the binder","text":"Dental Logbook is being built to keep these records in one place for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Records for these tests, without the binder"}
 heading: "Do backup sterilizers need weekly spore tests?"
 kicker: "Dental sterilizer monitoring · United States"
 byline: "Boldsand Software Inc. · Oct 6, 2026"

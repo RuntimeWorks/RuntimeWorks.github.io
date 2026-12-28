@@ -19,20 +19,10 @@
   "reviewed": "2026-11-07",
   "note": "Heading, promise and the dashboard match the cover (remade 2026-11-07 after the hero button was renamed)."
  },
- "The Dental Logbook page: “Sterilization records done properly, found in seconds”, beside a summary of the product: in development, a free pilot for dental offices.": {
-  "image": "cover-dental-logbook",
-  "reviewed": "2026-11-07",
-  "note": "Heading, promise and the summary card (in development, free pilot) match."
- },
  "The meal planner page: “A week of meals, planned to your budget”, beside the app’s icon.": {
   "image": "cover-meal-planner",
   "reviewed": "2026-11-07",
   "note": "Heading, promise and the app icon match."
- },
- "The Dental Logbook prototype’s Today screen for a sample office: 9 items on 3 sterilizers, 2 overdue, 2 due and 5 done, starting with Autoclave 1’s air-removal test and a load entry, both done.": {
-  "image": "dental-today",
-  "reviewed": "2026-11-07",
-  "note": "Rewritten 2026-11-07: now gives the screen's own summary (9 items, 2 overdue, 2 due, 5 done) and the two done rows that show."
  },
  "The spore test (BI) log as it prints on US Letter, landscape: office, sterilizer and month at the top, then rows for the date placed, sterilizer, cycle type, load, BI product and lot, control, date read, result, who read it and the action if it failed.": {
   "image": "tool-spore-test-log",
@@ -88,5 +78,25 @@
   "image": "puzzles",
   "reviewed": "2026-12-25",
   "note": "The page's title, five red rings (SEGMENTS, SATSUMA, MANDARIN, LIME, LEMON PEEL), the pencil, the green ground and the name are all in the picture."
+ },
+ "The Dental Logbook’s Today page for a sample office: Autoclave A is ready, Autoclave B is locked after a failed spore test with 14 loads set aside, two staff trainings are late, and what is due today is listed below.": {
+  "image": "app-today",
+  "reviewed": "2026-12-28",
+  "note": "Ready and Locked, 14 loads set aside, two late trainings and the list for today are on screen."
+ },
+ "Autoclave B failed its spore test: 19 packs already used, 39 packs set aside and 14 loads since the last pass, then the steps to follow, starting with the cause, and the visit codes of the packs already used.": {
+  "image": "app-failed-test",
+  "reviewed": "2026-12-28",
+  "note": "19, 39 and 14, the first two steps and the visit codes are on screen."
+ },
+ "The record binder for the sample office: four things an inspector would notice, then the binder’s cover and its chapters, with a tick or the number of missing records beside each.": {
+  "image": "app-binder",
+  "reviewed": "2026-12-28",
+  "note": "The four things, the cover and the chapters with ticks and missing records are on screen."
+ },
+ "The Dental Logbook page: “Sterilization records done properly, found in seconds”, beside the app’s Today page: one sterilizer ready, one locked after a failed spore test.": {
+  "image": "cover-dental-logbook",
+  "reviewed": "2026-12-28",
+  "note": "The promise, and the Today page with one ready and one locked sterilizer, are on the picture."
  }
 }

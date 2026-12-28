@@ -2,7 +2,7 @@
 title: "In-office or mail-in spore testing: how each works and what to record · Boldsand"
 description: "How in-office and mail-in spore testing work for each sterilizer, what each one asks of your staff, and the fields a spore-test record keeps. A plain guide for dental office managers."
 legacy: "/guides/in-office-vs-mail-in-spore-testing/"
-cta: {"heading":"Building the logbook for the fields above","text":"Dental Logbook is a record-keeping tool for sterilizer monitoring: spore tests and their controls, loads, results and the fields listed on this page, kept in one place. It is in development, and we are looking for dental offices to try it while we build. All guides","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"A logbook for the fields above"}
 heading: "In-office or mail-in spore testing: how each works and what to record"
 kicker: "Sterilizer monitoring · Guide"
 byline: "Boldsand Software Inc. · October 6, 2026"

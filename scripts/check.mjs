@@ -23,7 +23,7 @@ const warn = (m) => { warnings.push(m); console.log(`  warn ${m}`) }
 
 // Every built page, as its address.
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))
-const htmlFiles = walk(dist).filter((f) => f.endsWith(".html"))
+const htmlFiles = walk(dist).filter((f) => f.endsWith(".html") && !f.includes("/dental-logbook/try/")) // the app itself has its own checks: scripts/try-app.mjs
 const urlOf = (f) => { const r = "/" + path.relative(dist, f).replaceAll(path.sep, "/"); return r.endsWith("/index.html") ? r.slice(0, -10) : r }
 const built = Object.fromEntries(htmlFiles.map((f) => [urlOf(f), fs.readFileSync(f, "utf8")]))
 const isRedirect = (h) => /<meta http-equiv="refresh"/.test(h)
@@ -53,6 +53,7 @@ for (const [u, h] of Object.entries(built)) {
     const [p, frag] = href.split("#")
     const target = p === "" ? u : p.startsWith("/") ? p : new URL(p, `http://x${u}`).pathname
     links++
+    if (target === "/dental-logbook/try/" && fs.existsSync(path.join(dist, target, "index.html"))) continue // the app, not a page of the site
     if (/\.(pdf|xml|svg|jpg|png|webp|txt)$/.test(target)) { if (!fs.existsSync(path.join(dist, target))) fail(`${u}: link to ${href}: no such file`); continue }
     const page = resolvePage(target)
     if (page === null) fail(`${u}: link to ${href} has no page`)

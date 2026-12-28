@@ -2,7 +2,7 @@
 title: "Georgia dental sterilization rules: what to test, record and keep · Boldsand"
 description: "What Georgia requires for dental sterilizer records: spore test interval, implant loads, per-cycle checks, air-removal tests, failed-test steps, log contents, the three-year retention rule, and who inspects."
 legacy: "/states/georgia/"
-cta: {"heading":"The logbook this page describes is being built.","text":"The pilot Dental Logbook keeps a dental office’s sterilizer records: every load, every spore test, every air-removal test and every failure with what was done about it. It is being shaped with the first offices now. All states","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"The logbook this page describes"}
 heading: "Georgia dental sterilization rules: what to test, record and keep"
 kicker: "Georgia · Dental sterilizer records"
 lead: ["Georgia’s own rules give one number for sterilizer records: <b>keep them at least three years</b> (Georgia Board of Dentistry rule 150-8-.01(h)5). On spore tests, per-cycle checks and failure response the state’s rules are silent, and its unprofessional-conduct rule treats failing to follow CDC’s current recommendations as a violation and as a minimum standard of practice (Georgia Board of Dentistry rule 150-8-.01(a))."]

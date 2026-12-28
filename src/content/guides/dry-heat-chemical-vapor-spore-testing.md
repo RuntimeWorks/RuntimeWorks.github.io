@@ -2,7 +2,7 @@
 title: "Spore testing dry heat and chemical vapor sterilizers | Boldsand"
 description: "Every dry heat and chemical vapor sterilizer needs a spore test at least weekly; Florida counts hours of use instead: 40 for chemical vapor, 120 for dry heat and ethylene oxide, or 30 days. What one positive test means in a non-steam unit, and what to write down."
 legacy: "/guides/dry-heat-chemical-vapor-spore-testing/"
-cta: {"heading":"Records for these tests, without the binder","text":"Dental Logbook is being built to keep these records in one place for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Records for these tests, without the binder"}
 heading: "Spore tests for dry heat and chemical vapor sterilizers"
 kicker: "Dental sterilizer monitoring · United States"
 byline: "Boldsand Software Inc. · October 6, 2026"

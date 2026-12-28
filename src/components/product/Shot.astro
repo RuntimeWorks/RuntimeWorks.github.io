@@ -11,5 +11,5 @@ const { src, alt, caption, href, sizes = "(min-width: 1024px) 600px, 100vw", eag
   <div class:list={band ? "overflow-hidden rounded-card border-[10px] border-harbour-2 bg-harbour-2 shadow-frame" : "overflow-hidden rounded-[6px] shadow-shot"}>
     <Image src={src} alt={alt} widths={[400, 600, 900, 1200].filter((w) => w <= src.width * 1)} sizes={sizes} loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : undefined} class="block w-full" />
   </div>
-  {caption && <figcaption class:list={["mt-3 text-sm", band ? "text-on-harbour-2" : "text-gray-11"]}>{href ? <a href={href} class="font-medium text-accent-11 underline underline-offset-4">{caption}</a> : caption}</figcaption>}
+  {caption && <figcaption class:list={["mt-3 text-sm", band ? "text-on-harbour-2" : "text-gray-11"]}>{href ? <a href={href} class:list={["font-medium underline underline-offset-4", band ? "text-on-harbour" : "text-accent-11"]}>{caption}</a> : caption}</figcaption>}
 </figure>

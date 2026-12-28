@@ -2,7 +2,7 @@
 title: "Free Dental Sterilizer Load Log (Every Cycle) · Boldsand"
 description: "A free printable sterilizer load log for dental offices in the United States: one line for every cycle, with room for the load number, contents, indicators, readings, operator and outcome. Prints on US Letter, landscape."
 legacy: "/tools/sterilizer-load-log/"
-cta: {"heading":"Want this done for you?","text":"Dental Logbook · in development Dental Logbook is in development. All free tools","link":"Join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Free dental sterilizer load log (every cycle)"
 kicker: "Free tool · Dental offices in the United States"
 lead: ["For dental offices in the United States: one printable sheet that takes a line for every sterilizer cycle, free to print and free to use."]

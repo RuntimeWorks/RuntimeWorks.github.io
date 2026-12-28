@@ -2,7 +2,7 @@
 title: "OSHA Bloodborne Pathogens Training Record for Dental Offices · Boldsand"
 description: "A free, printable OSHA bloodborne pathogens training record for dental offices in the United States. What the standard requires in each record, and a blank log to type or write in and print."
 legacy: "/tools/osha-training-record/"
-cta: {"heading":"Want this done for you? Dental Logbook is in development.","text":"All free tools","link":"Join the free pilot"}
+cta: {"heading":"Want this done for you?"}
 heading: "Free OSHA bloodborne pathogens training record for dental offices"
 lead: ["This printable log is free for dental offices in the United States to record OSHA bloodborne pathogens training: who was trained, on what, by whom, and when the next session is due."]
 note: "This template helps you keep records. It is not legal advice; check your state board’s current rules."

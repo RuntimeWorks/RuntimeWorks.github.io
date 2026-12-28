@@ -2,7 +2,7 @@
 title: "How Often Must a Dental Office Spore Test Its Sterilizer? · Boldsand"
 description: "US dental offices spore test each sterilizer at least weekly with a biological indicator and a matching control; Florida's rule is stricter. What to do after a failed spore test, and what to record."
 legacy: "/guides/how-often-to-spore-test/"
-cta: {"heading":"Records for these tests, without the binder","text":"Dental Logbook is being built to keep these records in one place for US dental offices. Pilot offices shape what it records. All guides","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Records for these tests, without the binder"}
 heading: "How often must a dental office spore test its sterilizer?"
 kicker: "Dental sterilizer monitoring · United States"
 answer: ["<b>At least weekly for every sterilizer</b>, using a biological indicator and a control from the same lot (CDC, 2003 dental infection-control guidelines).","Florida offices test more often: steam and chemical vapor sterilizers every 40 hours of use or every 30 days, whichever comes first (Florida rule 64B5-25.003)."]

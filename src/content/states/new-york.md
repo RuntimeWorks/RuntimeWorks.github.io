@@ -2,7 +2,7 @@
 title: "New York dental sterilization rules: what to test, record and keep · Boldsand"
 description: "New York sets no spore-testing schedule and no records rule for sterilizer logs. What the state's own rules do require, topic by topic, with the source named for each rule."
 legacy: "/states/new-york/"
-cta: {"heading":"Help us build the sterilizer records module","text":"We are looking for dental offices to shape Dental Logbook around the records they already keep: spore tests, load records, air-removal tests and what happens after a failure, kept in one place and exported when you need them. Or email deya@boldsand.com with the words “Dental Logbook pilot”. All states","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Keep your sterilizer records in one place"}
 heading: "New York dental sterilization rules: what to test, record and keep"
 kicker: "New York · Dental sterilizer records"
 lead: ["<strong>New York sets no spore-testing frequency, no air-removal test rule and no records rule for sterilizer logs</strong> (New York rule 8 NYCRR 29.2(a)(13)). What the state does hold you to is one general duty: failing to use scientifically accepted infection prevention techniques for the cleaning and sterilization of instruments, devices, materials and work surfaces is unprofessional conduct (New York rule 8 NYCRR 29.2(a)(13)).","For dental office managers · Published Oct 6, 2026"]

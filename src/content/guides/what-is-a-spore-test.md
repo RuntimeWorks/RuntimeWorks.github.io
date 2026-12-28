@@ -2,7 +2,7 @@
 title: "What is a spore test? Biological indicators for dental offices | Boldsand"
 description: "A spore test checks that a sterilizer really works: spores go through a cycle, a control from the same lot proves the test, and the result goes in your records."
 legacy: "/guides/what-is-a-spore-test/"
-cta: {"heading":"Keep these results in one place","text":"Dental Logbook is being built to keep spore test results, controls and loads in one record for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"Keep these results in one place"}
 heading: "What is a spore test?"
 kicker: "Dental sterilizer monitoring · United States"
 answer: ["A spore test, also called a biological indicator, is a preparation of bacterial spores that is put through a sterilizer cycle to check that the sterilizer works (CDC, 2008 disinfection and sterilization guideline).","Dental offices run one on every sterilizer at least weekly, incubate it with a control from the same lot, and record the result (CDC, 2003 dental infection-control guidelines)."]

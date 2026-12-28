@@ -2,7 +2,7 @@
 title: "Sterilizer requalification: 3 spore tests after repair or a move | Boldsand"
 description: "When a dental sterilizer must be requalified, the three spore-test cycles per cycle type, the Bowie-Dick tests on pre-vacuum units, and what to record."
 legacy: "/guides/sterilizer-requalification/"
-cta: {"heading":"A requalification record that keeps its own history","text":"Dental Logbook is being built to keep these records in one place for US dental offices. Pilot offices shape what it records.","link":"Dental Logbook is in development: join the free pilot"}
+cta: {"heading":"A requalification record that keeps its own history"}
 heading: "Requalifying a sterilizer after a failure, repair, move or install"
 kicker: "Dental sterilizer monitoring · United States"
 answer: ["<b>Requalifying a sterilizer means running a fresh test series before it goes back to work: three consecutive spore tests (biological indicators) for each cycle type you use, plus three Bowie-Dick tests on a pre-vacuum steam sterilizer</b> (CDC, 2008 guideline for disinfection and sterilization, sterilizing practices).","The series is due after installation, a relocation, a redesign, a major repair or a sterilization failure (CDC, 2008 guideline for disinfection and sterilization, sterilizing practices). Where CDC's own texts disagree — empty chamber or fully loaded — follow the instructions from the maker of your sterilizer and record which state each cycle ran in."]
