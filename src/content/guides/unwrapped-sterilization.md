@@ -18,13 +18,13 @@ An unwrapped cycle is not an exception. Use mechanical and chemical indicators f
 
 The wider rule shows what that means: monitor each load with mechanical (e.g., time, temperature, and pressure) and chemical indicators <cite>(CDC, 2003 dental infection-control guidelines)</cite>. Keep the guideline’s “e.g.” in mind — time, temperature and pressure are examples, not a fixed list.
 
-Where the chemical indicator sits when there is no pack is not spelled out in the rows behind this page. That detail is a gap in the sources, not an oversight on your side. Your sterilizer’s own instructions are the place to settle it.
+Where the chemical indicator sits when there is no pack is not spelled out in the guidelines behind this page. That detail is a gap in the sources, not an oversight on your side. Your sterilizer’s own instructions are the place to settle it.
 
 ## Implantables: never unwrapped
 
 Do not sterilize implantable devices unwrapped <cite>(CDC, 2003 dental infection-control guidelines)</cite>. This sentence carries no hedge: there is no “whenever possible” and no emergency clause inside it.
 
-What an implant load needs instead sits outside the rows this page is built on. The guide [implant loads: the spore test, quarantine and what to do in an emergency](/guides/implant-loads-spore-test-and-quarantine/) covers that ground.
+What an implant load needs instead sits outside the guidelines this page is built on. The guide [implant loads: the spore test, quarantine and what to do in an emergency](/guides/implant-loads-spore-test-and-quarantine/) covers that ground.
 
 ## What to record
 
@@ -44,24 +44,24 @@ If you want the paper version first, the [free dental sterilizer load log](/tool
 
 ## How long unwrapped items keep: these sources do not say
 
-Search the web for unwrapped cycles and most pages answer with minutes and temperatures. The rows behind this page hold no such numbers. The two unwrapped sentences, the per-load monitoring rule and the record list say nothing about how long an unwrapped item stays usable after the cycle ends.
+Search the web for unwrapped cycles and most pages answer with minutes and temperatures. The guidelines behind this page hold no such numbers. The two unwrapped sentences, the per-load monitoring rule and the record list say nothing about how long an unwrapped item stays usable after the cycle ends.
 
-So this page will not give you a time. A number lifted from another document is only as good as that document’s authority, and none of the rows cited here carries one.
+So this page will not give you a time. A number lifted from another document is only as good as that document’s authority, and none of the guidelines cited here carries one.
 
 Where an answer has to come from instead: your sterilizer’s manufacturer instructions, your office’s own written policy, and your state board’s current rules.
 
 ## Wrapped and unwrapped, side by side
 
-<table><caption>What the rows behind this page say about each</caption><thead><tr><th scope="col">Question</th><th scope="col">Wrapped load</th><th scope="col">Unwrapped cycle</th></tr></thead><tbody><tr><th scope="row">Mechanical and chemical indicators</th><td>Every load: mechanical (e.g., time, temperature, and pressure) and chemical indicators <cite>(CDC, 2003 dental infection-control guidelines)</cite>.</td><td>Every cycle: mechanical and chemical indicators <cite>(CDC, 2003 dental infection-control guidelines)</cite>.</td></tr><tr><th scope="row">Implantable devices</th><td>Not covered by the rows behind this page.</td><td>Never: do not sterilize implantable devices unwrapped <cite>(CDC, 2003 dental infection-control guidelines)</cite>.</td></tr><tr><th scope="row">What gets recorded</th><td>The full record list for each cycle <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>.</td><td>The same list <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>, plus the unwrapped mark.</td></tr><tr><th scope="row">How long items keep after the cycle</th><td>Not answered by these rows.</td><td>Not answered by these rows.</td></tr></tbody></table>
+<table><caption>What the rules behind this page say about each</caption><thead><tr><th scope="col">Question</th><th scope="col">Wrapped load</th><th scope="col">Unwrapped cycle</th></tr></thead><tbody><tr><th scope="row">Mechanical and chemical indicators</th><td>Every load: mechanical (e.g., time, temperature, and pressure) and chemical indicators <cite>(CDC, 2003 dental infection-control guidelines)</cite>.</td><td>Every cycle: mechanical and chemical indicators <cite>(CDC, 2003 dental infection-control guidelines)</cite>.</td></tr><tr><th scope="row">Implantable devices</th><td>Not covered by the guidelines behind this page.</td><td>Never: do not sterilize implantable devices unwrapped <cite>(CDC, 2003 dental infection-control guidelines)</cite>.</td></tr><tr><th scope="row">What gets recorded</th><td>The full record list for each cycle <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>.</td><td>The same list <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>, plus the unwrapped mark.</td></tr><tr><th scope="row">How long items keep after the cycle</th><td>Not answered by these guidelines.</td><td>Not answered by these guidelines.</td></tr></tbody></table>
 
-## The exact words, with their row IDs
+## The exact words
 
-Everything above stands on four sentences. They are quoted exactly as the rule pack holds them, with the row IDs so you can check them.
+Everything above stands on four sentences. They are quoted word for word, with the recommendation’s number so you can check them.
 
--   “Use mechanical and chemical indicators for each unwrapped sterilization cycle” <cite>— row C03-11, recommendation VI.E.2 (CDC, 2003 dental infection-control guidelines).</cite>
--   “Do not sterilize implantable devices unwrapped” <cite>— row C03-11, recommendation VI.E.6 (CDC, 2003 dental infection-control guidelines).</cite>
--   “Monitor each load with mechanical (e.g., time, temperature, and pressure) and chemical indicators” <cite>— row C03-7, recommendation VI.F.2 (CDC, 2003 dental infection-control guidelines).</cite>
--   “For each sterilization cycle, record the type of sterilizer and cycle used; the load identification number; the load contents; the exposure parameters (e.g., time and temperature); the operator’s name or initials; and the results of mechanical, chemical, and biological monitoring” <cite>— row D08-6, recommendation 19.e (CDC, 2008 disinfection and sterilization guideline).</cite>
+-   “Use mechanical and chemical indicators for each unwrapped sterilization cycle” <cite>— recommendation VI.E.2 (CDC, 2003 dental infection-control guidelines).</cite>
+-   “Do not sterilize implantable devices unwrapped” <cite>— recommendation VI.E.6 (CDC, 2003 dental infection-control guidelines).</cite>
+-   “Monitor each load with mechanical (e.g., time, temperature, and pressure) and chemical indicators” <cite>— recommendation VI.F.2 (CDC, 2003 dental infection-control guidelines).</cite>
+-   “For each sterilization cycle, record the type of sterilizer and cycle used; the load identification number; the load contents; the exposure parameters (e.g., time and temperature); the operator’s name or initials; and the results of mechanical, chemical, and biological monitoring” <cite>— recommendation 19.e (CDC, 2008 disinfection and sterilization guideline).</cite>
 
 ## Common questions
 

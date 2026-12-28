@@ -14,7 +14,7 @@ note: "This page is not legal advice; check your state board's current rules."
 
 Spore testing is not an autoclave-only job. The CDC guidelines for dental offices say to monitor sterilizers at least weekly by using a biological indicator with a matching control, meaning a biological indicator and a control from the same lot number <cite>(CDC, 2003 dental infection-control guidelines)</cite>. That covers your dry heat cabinet and your chemical vapor unit the same way it covers a steam sterilizer <cite>(CDC, 2003 dental infection-control guidelines)</cite>.
 
-The indicator must fit the machine. The 2008 disinfection and sterilization guideline asks for an FDA-cleared commercial preparation of spores intended specifically for the type and cycle parameters of the sterilizer, and its one named example is for steam (e.g., Geobacillus stearothermophilus for steam) <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>. These rows name no spore species for dry heat or chemical vapor units, so this page does not invent one.
+The indicator must fit the machine. The 2008 disinfection and sterilization guideline asks for an FDA-cleared commercial preparation of spores intended specifically for the type and cycle parameters of the sterilizer, and its one named example is for steam (e.g., Geobacillus stearothermophilus for steam) <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>. These texts name no spore species for dry heat or chemical vapor units, so this page does not invent one.
 
 How the test is run, and what each way asks of your staff, is its own topic: [In-office or mail-in spore testing](/guides/in-office-vs-mail-in-spore-testing/).
 
@@ -48,7 +48,7 @@ For sterilization methods other than steam, the more conservative approach shoul
 
 After a single positive biological indicator in a dry heat, chemical vapor or ethylene oxide unit, treat as nonsterile everything the sterilizer processed, from the cycle that had the last negative spore test up to the next cycle that shows satisfactory spore test results <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>.
 
-One positive is the whole trigger. These rows give no single-retest shortcut for a non-steam unit. What they give instead is a window: from the last negative test to the next cycle with satisfactory results, everything is treated as nonsterile <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>.
+One positive is the whole trigger. These rules give no single-retest shortcut for a non-steam unit. What they give instead is a window: from the last negative test to the next cycle with satisfactory results, everything is treated as nonsterile <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>.
 
 The full routine, out of service to return to service, is laid out in [What to do when a dental sterilizer fails a spore test](/guides/what-to-do-when-a-spore-test-fails/).
 
@@ -67,14 +67,14 @@ A good log answers what the rows above ask for:
 -   The date of the test and the use time it covers, since use time is the number of cycles multiplied by the individual cycle time <cite>(Florida rule 64B5-25.003)</cite>.
 -   The result and who entered it. Dental Logbook will store both, next to the load it belongs to.
 
-How long to keep these records, who signs them and what else a record must contain are not set by the rows on this page. [How long to keep sterilization records](/guides/how-long-to-keep-sterilization-records/) covers the retention side.
+How long to keep these records, who signs them and what else a record must contain are not set by the rules on this page. [How long to keep sterilization records](/guides/how-long-to-keep-sterilization-records/) covers the retention side.
 
 ## What these sources do not say
 
-Where the source pack is silent, this page says so:
+Where the sources say nothing, this page says so:
 
--   Which spore species a dry heat or chemical vapor unit needs. The only named example in these rows is for steam (e.g., Geobacillus stearothermophilus for steam) <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>.
--   Any air-removal test for these two kinds of unit. The rows quoted on this page set none.
+-   Which spore species a dry heat or chemical vapor unit needs. The only named example in these texts is for steam (e.g., Geobacillus stearothermophilus for steam) <cite>(CDC, 2008 disinfection and sterilization guideline)</cite>.
+-   Any air-removal test for these two kinds of unit. The rules quoted on this page set none.
 -   Record contents, signatures and retention periods for spore tests.
 -   Schedules for states other than Florida. This page quotes Florida's rule; other states write their own.
 
@@ -84,22 +84,22 @@ Every rule on this page comes from the lines below, with their source IDs, so yo
 
 -   “Monitor sterilizers at least weekly by using a biological indicator with a matching control (i.e., biological indicator and control from same lot number)”
     
-    <cite>C03-1 · CDC, Guidelines for Infection Control in Dental Health-Care Settings — 2003 (MMWR 52/RR-17), recommendation VI.F.6 (strongly recommended), page 43</cite>
+    <cite>CDC, Guidelines for Infection Control in Dental Health-Care Settings — 2003 (MMWR 52/RR-17), recommendation VI.F.6 (strongly recommended), page 43</cite>
 -   “Use biologic indicators to monitor the effectiveness of sterilizers at least weekly with an FDA-cleared commercial preparation of spores (e.g., Geobacillus stearothermophilus for steam) intended specifically for the type and cycle parameters of the sterilizer.”
     
-    <cite>D08-1 · CDC/HICPAC, Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008, recommendation 16.d (strongly recommended)</cite>
+    <cite>CDC/HICPAC, Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008, recommendation 16.d (strongly recommended)</cite>
 -   “Adequacy of steam under pressure (e.g. autoclave) or chemical vapor sterilization must have their efficacy verified by appropriate biological monitoring at least once every 40 hours (2400 minutes) of use or at least once every thirty days, whichever comes first.”
     
-    <cite>FL-1 · Florida rule 64B5-25.003(9)</cite>
+    <cite>Florida rule 64B5-25.003(9)</cite>
 -   “Dry heat and ethylene oxide sterilizers must have their efficacy verified with appropriate biological monitoring every 120 hours of operation at sterilization parameters or every thirty days, whichever comes first. (Use time is determined by multiplying the number of cycles by the individual cycle time.)”
     
-    <cite>FL-2 · Florida rule 64B5-25.003(9)</cite>
+    <cite>Florida rule 64B5-25.003(9)</cite>
 -   “After a single positive biologic indicator used with a method other than steam sterilization, treat as nonsterile all items that have been processed in that sterilizer, dating from the sterilization cycle having the last negative biologic indicator to the next cycle showing satisfactory biologic indicator results.”
     
-    <cite>D08-9 · CDC/HICPAC, Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008, recommendation 16.e (suggested)</cite>
+    <cite>CDC/HICPAC, Guideline for Disinfection and Sterilization in Healthcare Facilities, 2008, recommendation 16.e (suggested)</cite>
 -   “This more conservative approach should always be used for sterilization methods other than steam” … “the sterilization process with liquid chemical sterilants cannot be verified with biological indicators”
     
-    <cite>C03-20 · CDC, Guidelines for Infection Control in Dental Health-Care Settings — 2003, pages 25 and 23</cite>
+    <cite>CDC, Guidelines for Infection Control in Dental Health-Care Settings — 2003, pages 25 and 23</cite>
 -   “Steam under pressure (e.g., autoclave);” “Dry-heat;” “Chemical vapor;” “Ethylene oxide;” “Devices used to achieve sterilization must be approved by the U.S. Food and Drug Administration (FDA) for sterilization.”
     
-    <cite>FL-4 · Florida rule 64B5-25.003(1)</cite>
+    <cite>Florida rule 64B5-25.003(1)</cite>

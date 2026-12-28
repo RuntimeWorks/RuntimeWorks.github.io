@@ -56,9 +56,9 @@ Read that narrowly. This page says only that the state's continuing-education ru
 
 ## Side by side: who trains, on what clock
 
-The last column names each row's rule and the ID of the quoted passage in our source notes (for example OSHA-1).
+The last column names the rule behind each row.
 
-<cite>OSHA bloodborne pathogens standard, 29 CFR 1910.1030 · OSHA-1</cite><cite>CDC, Infection Prevention Checklist for Dental Settings · CHK-9</cite><cite>New York Education Law §6505-b; NYSED · NY-5</cite><cite>New Jersey rule 13:30-8.5A · NJ-4</cite><cite>New Jersey rule 13:30-5.1(e)1iii · NJ-5</cite><cite>Georgia Board of Dentistry rule 150-3-.09 · GA-5</cite><cite>Pennsylvania Code 49 Pa. Code §33.401 · PA-3</cite>
+<cite>OSHA bloodborne pathogens standard, 29 CFR 1910.1030</cite><cite>CDC, Infection Prevention Checklist for Dental Settings</cite><cite>New York Education Law §6505-b; NYSED</cite><cite>New Jersey rule 13:30-8.5A</cite><cite>New Jersey rule 13:30-5.1(e)1iii</cite><cite>Georgia Board of Dentistry rule 150-3-.09</cite><cite>Pennsylvania Code 49 Pa. Code §33.401</cite>
 
 <table><caption>Training and CE duties by owner, requirement and schedule</caption><thead><tr><th scope="col">Who</th><th scope="col">What is required</th><th scope="col">When it is due</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">Every employee with occupational exposure, any US dental office</th><td>Training on bloodborne pathogens and the controls the office uses</td><td>At initial assignment to tasks where exposure may take place, then at least annually, within one year of the previous training</td></tr><tr><th scope="row">Staff who reprocess reusable instruments</th><td>Training for reprocessing</td><td>Upon hire, at least annually, and whenever new equipment or processes are introduced</td></tr><tr><th scope="row">New York dentists</th><td>Course work on infection control and barrier precautions</td><td>Every four years, attested at every registration</td></tr><tr><th scope="row">New Jersey personnel, trained by the dentist</th><td>Infection prevention education and training, provided or made available</td><td>At least once every biennial renewal period</td></tr><tr><th scope="row">New Jersey dentists, their own CE</th><td>Two hours on preventing and controlling infectious diseases</td><td>Each biennial licensing period</td></tr><tr><th scope="row">Georgia licensees</th><td>Two hours of the CE minimum on infection control, including dental unit water lines</td><td>Each renewal cycle; in force since January 1, 2024</td></tr><tr><th scope="row">Pennsylvania licensees</th><td>No infection-control subject in the CE rule</td><td>Silent: the rule sets no such schedule</td></tr></tbody></table>
 
@@ -78,7 +78,7 @@ Dental Logbook will keep one training record per session — date, topic, traine
 
 ## Where this page is silent
 
-**Florida is not in the sources behind this page.** Florida's infection control training and continuing-education rules are not among the rule texts this guide is built from, so this page does not state them. This site's [Florida dental sterilization rules](/states/florida/) page covers a different subject for Florida: spore testing, records and retention.
+**Florida is not covered here.** Florida's infection control training and continuing-education rules are not among the rule texts this guide is built from, so this page does not state them. This site's [Florida dental sterilization rules](/states/florida/) page covers a different subject for Florida: spore testing, records and retention.
 
 This page covers the federal rules and four states: New York, New Jersey, Pennsylvania and Georgia. For every other state it is silent; check that state's board.
 

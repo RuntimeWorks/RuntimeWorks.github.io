@@ -14,33 +14,33 @@ Print one sheet per sterilizer and keep it by the sterilizer all year. Each week
 
 ## The four rules this calendar is built on
 
-Each rule below is quoted from the source that states it, with the row ID this site keeps it under. Nothing on this page adds a rule the sources do not hold.
+Each rule below is quoted from the source that states it. Nothing on this page adds a rule the sources do not have.
 
 -   Test each sterilizer at least weekly with a biological indicator and a matching control, meaning the biological indicator and the control come from the same lot number (CDC, 2003 dental infection-control guidelines).
     
     > “Monitor sterilizers at least weekly by using a biological indicator with a matching control (i.e., biological indicator and control from same lot number)”
     > 
-    > <cite>CDC, 2003 dental infection-control guidelines, Recommendation VI.F.6 · row C03-1</cite>
+    > <cite>CDC, 2003 dental infection-control guidelines, Recommendation VI.F.6</cite>
     
     > “A spore test should be used at least weekly to monitor sterilizers.”
     > 
-    > <cite>CDC, 2016 summary of infection prevention practices · row SUM-1</cite>
+    > <cite>CDC, 2016 summary of infection prevention practices</cite>
     
     > “A biologic indicator (i.e., spore test) is used at least weekly and with every load containing implantable items”
     > 
-    > <cite>CDC infection prevention checklist for dental settings · row CHK-1</cite>
+    > <cite>CDC infection prevention checklist for dental settings</cite>
     
 -   Put a biological indicator in every sterilizer load that contains an implantable device, and verify the results before the implantable device is used, whenever possible (CDC, 2003 dental infection-control guidelines).
     
     > “Use a biological indicator for every sterilizer load that contains an implantable device. Verify results before using the implantable device, whenever possible”
     > 
-    > <cite>CDC, 2003 dental infection-control guidelines, Recommendation VI.F.7 · row C03-3</cite>
+    > <cite>CDC, 2003 dental infection-control guidelines, Recommendation VI.F.7</cite>
     
 -   In Florida, steam under pressure (e.g. autoclave) and chemical vapor sterilizers must have their efficacy verified by appropriate biological monitoring at least once every 40 hours (2,400 minutes) of use or at least once every thirty days, whichever comes first (Florida rule 64B5-25.003).
     
     > “Adequacy of steam under pressure (e.g. autoclave) or chemical vapor sterilization must have their efficacy verified by appropriate biological monitoring at least once every 40 hours (2400 minutes) of use or at least once every thirty days, whichever comes first.”
     > 
-    > <cite>Florida rule 64B5-25.003(9) · row FL-1</cite>
+    > <cite>Florida rule 64B5-25.003(9)</cite>
     
 -   In Florida, dry heat and ethylene oxide sterilizers must have their efficacy verified with appropriate biological monitoring every 120 hours of operation at sterilization parameters or every thirty days, whichever comes first (Florida rule 64B5-25.003).
     
@@ -48,7 +48,7 @@ Each rule below is quoted from the source that states it, with the row ID this s
     
     > “Dry heat and ethylene oxide sterilizers must have their efficacy verified with appropriate biological monitoring every 120 hours of operation at sterilization parameters or every thirty days, whichever comes first. (Use time is determined by multiplying the number of cycles by the individual cycle time.)”
     > 
-    > <cite>Florida rule 64B5-25.003(9) · row FL-2</cite>
+    > <cite>Florida rule 64B5-25.003(9)</cite>
     
 
 ## Where the sources differ — and where they are silent
@@ -59,13 +59,13 @@ The sources on this page do not agree on one schedule: CDC's recommendation is a
 
 This calendar, and Dental Logbook, mark a test due at the earliest of the limits, so one sheet answers both schedules. That choice of “earliest” is ours; no source quoted here asks for a calendar at all.
 
-<table><caption>CDC's recommendation and Florida's rule, side by side</caption><thead><tr><th scope="col">On these sheets</th><th scope="col">CDC's recommendation</th><th scope="col">Florida's rule</th></tr></thead><tbody><tr><th scope="row">One box per week</th><td>A spore test at least weekly for each sterilizer (CDC, 2003 dental infection-control guidelines).</td><td>At least every 40 hours (2,400 minutes) of use or at least every 30 days, whichever comes first, for steam and chemical vapor; every 120 hours of operation or every 30 days, whichever comes first, for dry heat and ethylene oxide (Florida rule 64B5-25.003).</td></tr><tr><th scope="row">The implant-load box</th><td>A biological indicator for every load that contains an implantable device, with results verified before the device is used, whenever possible (CDC, 2003 dental infection-control guidelines).</td><td>Silent. The Florida rows quoted on this page set intervals and use time; they do not mention implant loads.</td></tr><tr><th scope="row">The control box</th><td>A biological indicator with a matching control, meaning the biological indicator and the control from the same lot number (CDC, 2003 dental infection-control guidelines).</td><td>Silent. The Florida rows quoted on this page do not mention a control.</td></tr><tr><th scope="row">Use time and 30 days</th><td>Silent. The CDC rows quoted on this page do not count use time.</td><td>Use time is determined by multiplying the number of cycles by the individual cycle time, and the test interval is 40 hours (2,400 minutes) of use or 30 days for steam and chemical vapor, 120 hours of operation or 30 days for dry heat and ethylene oxide, whichever comes first (Florida rule 64B5-25.003).</td></tr></tbody></table>
+<table><caption>CDC's recommendation and Florida's rule, side by side</caption><thead><tr><th scope="col">On these sheets</th><th scope="col">CDC's recommendation</th><th scope="col">Florida's rule</th></tr></thead><tbody><tr><th scope="row">One box per week</th><td>A spore test at least weekly for each sterilizer (CDC, 2003 dental infection-control guidelines).</td><td>At least every 40 hours (2,400 minutes) of use or at least every 30 days, whichever comes first, for steam and chemical vapor; every 120 hours of operation or every 30 days, whichever comes first, for dry heat and ethylene oxide (Florida rule 64B5-25.003).</td></tr><tr><th scope="row">The implant-load box</th><td>A biological indicator for every load that contains an implantable device, with results verified before the device is used, whenever possible (CDC, 2003 dental infection-control guidelines).</td><td>Silent. The Florida rules quoted on this page set intervals and use time; they do not mention implant loads.</td></tr><tr><th scope="row">The control box</th><td>A biological indicator with a matching control, meaning the biological indicator and the control from the same lot number (CDC, 2003 dental infection-control guidelines).</td><td>Silent. The Florida rules quoted on this page do not mention a control.</td></tr><tr><th scope="row">Use time and 30 days</th><td>Silent. The CDC guidelines quoted on this page do not count use time.</td><td>Use time is determined by multiplying the number of cycles by the individual cycle time, and the test interval is 40 hours (2,400 minutes) of use or 30 days for steam and chemical vapor, 120 hours of operation or 30 days for dry heat and ethylene oxide, whichever comes first (Florida rule 64B5-25.003).</td></tr></tbody></table>
 
 ### What the quoted sources do not say
 
 -   They do not say which weekday a test must fall on. The boxes on these sheets are numbered weeks, Monday to Sunday; the office chooses the day.
 -   They do not say what a calendar should look like. The layout, the columns and the box sizes are this page's design.
--   The Florida rows quoted here do not mention implant loads. The implant box on both sheets follows CDC's recommendation (CDC, 2003 dental infection-control guidelines).
+-   The Florida rules quoted here do not mention implant loads. The implant box on both sheets follows CDC's recommendation (CDC, 2003 dental infection-control guidelines).
 -   They do not say how long to keep the filled sheets. This page sets no retention period.
 
 ## The 2027 calendar

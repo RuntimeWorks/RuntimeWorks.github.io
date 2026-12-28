@@ -14,7 +14,7 @@ note: "This page is not legal advice; check your state board's current rules."
 
 Every spore test ends in one of three results. The names below describe what the test and its control show; the sentences that tell you what to do carry their sources.
 
-<table><caption>The three spore test results, side by side</caption><thead><tr><th scope="col">Result</th><th scope="col">What the record shows</th><th scope="col">What it means</th><th scope="col">What happens next</th></tr></thead><tbody><tr><th scope="row">Negative</th><td>No growth in the test indicator.</td><td>The test passed.</td><td>The result is written down and kept (CDC, 2003 dental infection-control guidelines).</td></tr><tr><th scope="row">Positive</th><td>Growth in the test indicator.</td><td>The test failed: this is the cycle that produced the failure.</td><td>Repeat the spore test immediately, loading the sterilizer correctly and using the same cycle that produced the failure, and take the sterilizer out of service (CDC, 2003 dental infection-control guidelines).</td></tr><tr><th scope="row">Invalid</th><td>The control does not grow.</td><td>The result cannot count: growth of the control is what makes a result valid.</td><td>The source pack for this guide does not say what an invalid result obliges. Dental Logbook will flag the test so the office can decide, and record what it decided.</td></tr></tbody></table>
+<table><caption>The three spore test results, side by side</caption><thead><tr><th scope="col">Result</th><th scope="col">What the record shows</th><th scope="col">What it means</th><th scope="col">What happens next</th></tr></thead><tbody><tr><th scope="row">Negative</th><td>No growth in the test indicator.</td><td>The test passed.</td><td>The result is written down and kept (CDC, 2003 dental infection-control guidelines).</td></tr><tr><th scope="row">Positive</th><td>Growth in the test indicator.</td><td>The test failed: this is the cycle that produced the failure.</td><td>Repeat the spore test immediately, loading the sterilizer correctly and using the same cycle that produced the failure, and take the sterilizer out of service (CDC, 2003 dental infection-control guidelines).</td></tr><tr><th scope="row">Invalid</th><td>The control does not grow.</td><td>The result cannot count: growth of the control is what makes a result valid.</td><td>The texts this guide is built on do not say what an invalid result obliges. Dental Logbook will flag the test so the office can decide, and record what it decided.</td></tr></tbody></table>
 
 ## The control must grow first
 
@@ -55,29 +55,29 @@ The steps after that repeat belong in a page of their own. Use the failed-test g
 
 ## The exact words this page relies on
 
-Every rule sentence above comes from one of these four rows of our source pack. Nothing else on this page is a rule.
+Every rule sentence above comes from one of these four passages. Nothing else on this page is a rule.
 
 > “Monitor sterilizers at least weekly by using a biological indicator with a matching control (i.e., biological indicator and control from same lot number)”
 
-C03-1 · CDC, 2003 dental infection-control guidelines, p. 43
+CDC, 2003 dental infection-control guidelines, p. 43
 
 > “A control BI, from the same lot as the test indicator and not processed through the sterilizer, should be incubated with the test BI”
 
-C03-5 · CDC, 2003 dental infection-control guidelines, p. 24
+CDC, 2003 dental infection-control guidelines, p. 24
 
 > “the spore test should be repeated immediately after correctly loading the sterilizer and using the same cycle that produced the failure. The sterilizer should be removed from service, and all records reviewed of chemical and mechanical monitoring since the last negative BI test.”
 
-C03-15 · CDC, 2003 dental infection-control guidelines, p. 24
+CDC, 2003 dental infection-control guidelines, p. 24
 
 > “Results of biological monitoring should be recorded and sterilization monitoring records (i.e., mechanical, chemical, and biological) retained long enough to comply with state and local regulations.”
 
-C03-21 · CDC, 2003 dental infection-control guidelines, p. 25
+CDC, 2003 dental infection-control guidelines, p. 25
 
 ## Where our sources stop
 
-What the pack is silent on matters as much as what it says. So, plainly:
+What the sources leave out matters as much as what it says. So, plainly:
 
 -   it does not say what to do when the control fails to grow; it marks a result without control growth as invalid and stops there;
--   the state rules in the pack add nothing about what a spore test record must contain; on record contents they are silent;
+-   the state rules we read add nothing about what a spore test record must contain; on record contents they are silent;
 -   the sources behind the later steps do not agree on the cycles that qualify a sterilizer again after a repeat positive, so this page does not pick a side;
--   no source read for this pack requires patient names in a sterilizer record.
+-   none of the sources we read requires patient names in a sterilizer record.

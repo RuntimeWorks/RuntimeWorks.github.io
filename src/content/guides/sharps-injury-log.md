@@ -31,32 +31,32 @@ Nothing here says how often the government asks, or of whom. This page does not 
 
 ## The rules, word for word
 
-Every rule sentence on this page rests on three rows of the research pack behind it: OSHA-6, OSHA-5 and OSHA-4. Here they are exactly as written, each with where it sits in the regulations.
+Every rule sentence on this page rests on the passages below. Here they are exactly as written, each with where it sits in the regulations.
 
 -   “required to maintain a log of occupational injuries and illnesses under 29 CFR part 1904”
     
-    <cite>OSHA-6 · 29 CFR 1910.1030(h)(5)(ii) · OSHA bloodborne pathogens standard</cite>
+    <cite>29 CFR 1910.1030(h)(5)(ii) · OSHA bloodborne pathogens standard</cite>
 -   “6212 Offices of Dentists”
     
-    <cite>OSHA-6 · 1904 Subpart B App. A · OSHA injury and illness recordkeeping rules</cite>
+    <cite>1904 Subpart B App. A · OSHA injury and illness recordkeeping rules</cite>
 -   “you do not need to keep OSHA injury and illness records unless the government asks you to keep the records”
     
-    <cite>OSHA-6 · 1904.2(a)(1) · OSHA injury and illness recordkeeping rules</cite>
+    <cite>1904.2(a)(1) · OSHA injury and illness recordkeeping rules</cite>
 -   “Identification and documentation of the source individual, unless the employer can establish that identification is infeasible or prohibited by state or local law”
     
-    <cite>OSHA-5 · 29 CFR 1910.1030(f)(3)(ii) · OSHA bloodborne pathogens standard</cite>
+    <cite>29 CFR 1910.1030(f)(3)(ii) · OSHA bloodborne pathogens standard</cite>
 -   “Kept confidential”
     
-    <cite>OSHA-4 · 29 CFR 1910.1030(h)(1)(iii), (iv) · OSHA bloodborne pathogens standard, on employee medical records</cite>
+    <cite>29 CFR 1910.1030(h)(1)(iii), (iv) · OSHA bloodborne pathogens standard, on employee medical records</cite>
 -   “for at least the duration of employment plus 30 years”
     
-    <cite>OSHA-4 · 29 CFR 1910.1030(h)(1)(iii), (iv) · OSHA bloodborne pathogens standard, on employee medical records</cite>
+    <cite>29 CFR 1910.1030(h)(1)(iii), (iv) · OSHA bloodborne pathogens standard, on employee medical records</cite>
 
 ## What to record
 
 Here the sources go quiet, and this page does not fill the silence with guesses. The rules quoted above say who keeps a sharps injury log. They do not say what an entry in it must contain.
 
-What the pack does hold is the documentation around an exposure incident. Exposure follow-up includes identification and documentation of the source individual, unless the employer can establish that identification is infeasible or prohibited by state or local law (OSHA bloodborne pathogens standard, 29 CFR 1910.1030).
+What the rules do cover is the documentation around an exposure incident. Exposure follow-up includes identification and documentation of the source individual, unless the employer can establish that identification is infeasible or prohibited by state or local law (OSHA bloodborne pathogens standard, 29 CFR 1910.1030).
 
 The source individual is often a patient. That is why the identity stays in the follow-up record and not in the logbook.
 
@@ -76,7 +76,7 @@ Dental Logbook will not store patient names or anything else about patients. It 
 
 ## Check your state plan
 
-This page is built from federal sources. Its research pack holds no state-plan rules, so this page cannot say what a state plan requires on top of them.
+This page is built from federal sources. It covers no state-plan rules, so it cannot say what a state plan requires on top of them.
 
 If your office works under a state OSHA plan, check your state plan’s current rules before you act on anything here. The same goes for any state board rule that touches injury records.
 

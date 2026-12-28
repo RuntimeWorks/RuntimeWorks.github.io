@@ -28,10 +28,22 @@ const RETITLED = {
 }
 for (const [u, titles] of Object.entries(RETITLED)) DROPPED[u] = [...(DROPPED[u] ?? []), ...titles]
 
+// Our own notes never reach a reader (founder: "never show buyers our research"). On 2026-12-28 nineteen pages still
+// carried the row codes and file names of the notes they were written from. The codes are taken out of the old text
+// before it is looked for; the sentences written again by hand stand in reworded.json, old words first.
+const CODE = "(?:C03|D08|FL|GA|NJ|NY|PA|OSHA|CHK|FAQ|SUM)-\\d+[a-z]?"
+const INTERNAL = new RegExp(`rule pack|(?:research|source|sources) pack|\\brow IDs?\\b|\\b(?:conflict|item) K\\d|conflict note|SOURCES\\.md|\\b${CODE}\\b|the pack['’]s (?:own|handling)|Research summary|our source notes|the pack is silent|\\bpack holds\\b|\\bthis pack\\b|\\bthe founder\\b|\\bTODO\\b|\\bTBD\\b|lorem ipsum`, "i")
+const uncoded = (s) => s
+  .replace(/\s*\((?:our sources pack|US sterilizer rule pack), (?:conflict|item) K\d+\)/g, "").replace(/ \(SOURCES\.md, conflict row K\d\)/g, "")
+  .replace(new RegExp(`\\b${CODE} · `, "g"), "").replace(new RegExp(`(?: ·|,) (?:row )?${CODE}\\b`, "g"), "").replace(new RegExp(`rows? ${CODE}(?:, ${CODE})*$`), "")
+  .replace(new RegExp(`— row ${CODE}, `, "g"), "— ").replace(new RegExp(`^(?:${CODE}(?:, )?)+$`), "").replace(new RegExp(`(?<=\\S)\\s*${CODE}$`), "")
+const REWORDED = new Set(JSON.parse(fs.readFileSync(path.join(import.meta.dirname, "reworded.json"), "utf8")).map(([old]) => old))
+
 const norm = (s) => s.normalize("NFKC").replace(/[‘’′]/g, "'").replace(/[“”″]/g, '"').replace(/[–—−]/g, "-")
   .replace(/…/g, "...").replace(/ | /g, " ").replace(/&/g, "&").replace(/\s+/g, " ").replace(/\s+([.,;:!?)])/g, "$1").replace(/\(\s+/g, "(").trim().toLowerCase()
 
-let missing = 0, checked = 0
+let missing = 0, checked = 0, reworded = 0
+const left = []
 for (const file of pages()) {
   const url = `/${file.replace(/index\.html$/, "")}`
   if (REWRITTEN[url]) { console.log(`  skip ${url}: ${REWRITTEN[url]}`); continue }
@@ -49,14 +61,15 @@ for (const file of pages()) {
   const now = norm($n("main").text() + " " + $n("main input").map((_, i) => $n(i).attr("value") ?? "").get().join(" "))
   const blocks = main.find("h1, h2, h3, h4, p, li, td, th, dt, dd, caption, figcaption, summary, label, legend, blockquote").filter((_, e) => !$(e).find("p, li, h2, h3, h4, table, ul, ol").length)
   for (const b of blocks.toArray()) {
-    const text = norm($(b).text())
+    const words = $(b).text().replace(/\s+/g, " ").trim(), text = norm(INTERNAL.test(words) ? uncoded(words) : words)
+    if (REWORDED.has(words)) { reworded++; continue }
     if (text.length < 3 || (DROPPED[url] ?? []).some((d) => norm(d) === text)) continue
     checked++
-    if (!now.replace(/\s/g, "").includes(text.replace(/\s/g, ""))) { missing++; console.log(`  FAIL ${url}: missing "${$(b).text().replace(/\s+/g, " ").trim().slice(0, 110)}"`) }
+    if (!now.replace(/\s/g, "").includes(text.replace(/\s/g, ""))) { missing++; left.push([words, url]); console.log(`  FAIL ${url}: missing "${$(b).text().replace(/\s+/g, " ").trim().slice(0, 110)}"`) }
     // The check above ignores spaces, so a line break lost in the move ("Date of<br>positive result" printed as
     // "Date ofpositive result") would pass it. Where the old block broke a line, the words must still be apart.
     else if ($(b).find("br").length) {
-      const spaced = norm($(b).clone().find("br").replaceWith(" ").end().text())
+      const apart = $(b).clone().find("br").replaceWith(" ").end().text().replace(/\s+/g, " ").trim(), spaced = norm(INTERNAL.test(apart) ? uncoded(apart) : apart)
       if (!now.includes(spaced)) { missing++; console.log(`  FAIL ${url}: words joined where the old page broke the line: "${spaced.slice(0, 80)}"`) }
     }
   }
@@ -68,5 +81,12 @@ for (const f of fs.readdirSync(dist, { recursive: true }).filter((f) => f.endsWi
   const t = $n("main").text()
   if (/\*\*|__\w/.test(t)) { missing++; console.log(`  FAIL ${f}: raw Markdown marks in the text: "${t.match(/.{0,40}(\*\*|__\w).{0,40}/s)[0].replace(/\s+/g, " ")}"`) }
 }
-console.log(`\n${checked} blocks of old text checked, ${missing} missing`)
+for (const f of fs.readdirSync(dist, { recursive: true }).filter((f) => f.endsWith(".html"))) {
+  const $n = cheerio.load(fs.readFileSync(path.join(dist, f), "utf8"))
+  const said = [$n("script[type='application/ld+json']").text(), $n("meta[content]").map((_, e) => $n(e).attr("content")).get().join(" "), ($n("script, style").remove(), $n("body").text())].join(" ")
+  const hit = said.match(new RegExp(`.{0,50}(?:${INTERNAL.source}).{0,50}`, "is"))
+  if (hit) { missing++; console.log(`  FAIL ${f}: our own notes show: "${hit[0].replace(/\s+/g, " ")}"`) }
+}
+if (process.argv.includes("--list")) console.log(JSON.stringify(left, null, 1))
+console.log(`\n${reworded} sentences written again on purpose; ${checked} blocks of old text checked, ${missing} missing`)
 process.exit(missing ? 1 : 0)

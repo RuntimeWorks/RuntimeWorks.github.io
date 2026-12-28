@@ -87,7 +87,7 @@ Dental Logbook keeps these fields on one requalification record per sterilizer, 
 
 -   What counts as a “major repair”. The trigger sentence names it and stops there (CDC, 2008 guideline for disinfection and sterilization, sterilizing practices).
 -   Counts for non-steam units. The trigger sentence covers steam, ETO and other low-temperature sterilizers, but the three-cycle protocol after it is written in steam terms (CDC, 2008 guideline for disinfection and sterilization, sterilizing practices). These sources give no separate requalification count for dry heat or ethylene oxide units.
--   State rules. No state rule in this page's source pack sets its own requalification test counts. Routine spore-test schedules are a separate question.
+-   State rules. None of the state rules we read sets its own requalification test counts. Routine spore-test schedules are a separate question.
 -   Where a source keeps a limit, so does this page: the three cycles use “an appropriate test package or tray” (CDC, 2008 guideline for disinfection and sterilization, sterilizing practices), and the cycle-type sentence lists “e.g., vacuum-assisted, gravity” as examples, not as a complete list (CDC, 2008 guideline for disinfection and sterilization, sterilizing practices).
 
 ## Guides and tools that go with this one
