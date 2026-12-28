@@ -1,5 +1,6 @@
 ---
-// Food Safety Logbook. Every sentence is the live page's (2026-10-29); the layout is the shared product sections.
+// Food Safety Logbook. The screens, the sample report and what is said of French are of 2026-12-28; the rest is the page of 2026-10-29.
+// /food-safety/try/ is the app's own sample kitchen (`npm run build:try` in ~/food-safety-logbook, copied to public/). It runs in the reader's browser alone.
 import Base from "../../layouts/Base.astro"
 import Hero from "../../components/product/Hero.astro"
 import Section from "../../components/product/Section.astro"
@@ -10,21 +11,15 @@ import Faq from "../../components/product/Faq.astro"
 import Shot from "../../components/product/Shot.astro"
 import Button from "../../components/Button.astro"
 import { brand } from "../../data/brand"
-import dashboard from "../../assets/food-safety/app-dashboard.webp"
-import outOfRange from "../../assets/food-safety/app-out-of-range.webp"
-import dueList from "../../assets/food-safety/app-due-list.png"
-import report from "../../assets/food-safety/report-page-1.webp"
+import today from "../../assets/food-safety/app-today.webp"
+import kitchen from "../../assets/food-safety/app-kitchen.webp"
+import inspection from "../../assets/food-safety/app-inspection.webp"
+import cooling from "../../assets/food-safety/app-cooling.webp"
+import report from "../../assets/food-safety/report-sample-page-1.webp"
 
 const pilotHref = `mailto:${brand.email}?subject=${encodeURIComponent("Free records check")}&body=${encodeURIComponent("Business name:\nType (restaurant, bakery, processor...):\nTown:\nBest time to talk:\n")}`
 const smsHref = `sms:${brand.phone.tel}?&body=${encodeURIComponent("Hi Deya, I'd like to talk about a pilot. Business: ")}`
-const log = [
-  ["06:58", "Walk-in cooler", "3.1 °C", "MB"],
-  ["07:04", "Freezer no. 1", "−19.4 °C", "MB"],
-  ["09:40", "Delivery · dairy", "3.8 °C", "JL"],
-  ["11:30", "Hot hold · soup", "68 °C", "JL"],
-  ["14:10", "Prep fridge", "6.2 °C", "SA", "→ moved stock to walk-in, recheck"],
-  ["14:40", "Prep fridge", "3.6 °C", "SA"],
-]
+const sample = "/food-safety/try/"
 const checks = ["Cooler & freezer temperatures", "Hot & cold holding", "Cooling", "Cleaning & sanitizing", "Deliveries & supplier checks", "Pest checks", "Corrective actions"]
 const provinces = [
   { name: "Prince Edward Island", text: "Records: sanitizer test records kept 12 months (s.18). If your licence requires a food safety management system, its monitoring records are kept at the premises for 12 months (s.30)." },
@@ -41,42 +36,25 @@ const faq = [
   { q: "We already use paper and it works. Why change?", a: "If your binder is complete, on time and easy to find, keep it. If you’d like to see the difference, a free setup session puts your own checks in the app so you can compare." },
   { q: "What if the Wi-Fi drops?", a: "Checks still save on the phone or tablet, and they are sent as soon as the connection comes back. The screen shows when something is waiting to send." },
   { q: "Where are my records stored?", a: "We are setting up the logbook to store pilot records in Canada, before the first pilot starts. They belong to you, and you can export all of them at any time." },
-  { q: "Is it available in French?", a: "Not yet. French is planned. If your team needs it, tell us and we’ll let you know when it’s ready." },
+  { q: "Is it available in French?", a: "Yes. Every screen and every printed page is in English and in French, and each person can switch." },
   { q: "Do you work outside PEI?", a: "Not yet. Pilots start in Prince Edward Island. Elsewhere in Atlantic Canada? Leave your name and we’ll tell you when we’re there." },
 ]
 ---
-<Base image="/assets/og-boldsand.jpg" title="Food Safety Logbook for PEI Food Businesses · Boldsand" description="Swap the clipboard for a simple phone checklist. Temperatures, cleaning and deliveries logged on time, records ready when the inspector walks in. Set up for you by a local Charlottetown developer.">
-  <Hero name="Food Safety Logbook" promise="Records ready for your inspector, every shift." lead="Temperatures, cleaning and deliveries, logged on any phone on time, by the person who checked." status="Pilot open" facts={["Set up for you", "Any phone or tablet", "Local, in Charlottetown"]}>
+<Base image="/assets/og-boldsand.jpg" title="Food Safety Logbook for PEI Food Businesses · Boldsand" description="Temperatures, cooling, cleaning and deliveries logged on time, records ready when the inspector walks in. Try it now with a sample kitchen, no sign-up. Built in Charlottetown.">
+  <Hero name="Food Safety Logbook" promise="Records ready for your inspector, every shift." lead="Temperatures, cleaning and deliveries, logged on any phone on time, by the person who checked." status="Pilot open" facts={["No sign-up to try it", "English and French", "Local, in Charlottetown"]}>
     <Fragment slot="actions">
-      <Button href="#pilot" variant="light">See the founding pilot</Button>
-      <Button href={pilotHref} variant="ghost">Book a free setup session</Button>
+      <Button href={sample} variant="light">Try it with a sample kitchen</Button>
+      <Button href="#pilot" variant="ghost">See the founding pilot</Button>
     </Fragment>
-    <Shot slot="visual" band src={dashboard} eager alt="The owner’s dashboard on a tablet: today’s counts for on time, late, out of range, still to do and open rechecks, today’s schedule, and a 30-day calendar of checks done out of checks due." caption="The owner sees the whole day at once. What’s done, what’s late, what was out of range, and 30 days of history, from any phone or computer." />
+    <Shot slot="visual" band src={today} href={sample} eager alt="The Today page of a sample kitchen: 12 of 24 checks done, one late, a line of the day with a dot for each check, then three things that need someone: a prep fridge at 6.1 °C, soup 42 minutes late and a certificate with 39 days left." caption="The Today page of the sample kitchen. Open it and press anything." />
   </Hero>
 
-  <Section id="screens" title="The logbook in use" intro="Screens from the working logbook, filled with demo data from a sample bakery. No mock-ups.">
-    <div class="grid items-start gap-10 md:grid-cols-2 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,0.7fr)_minmax(0,1.2fr)] [&>*]:min-w-0">
-      <Shot src={dueList} sizes="(min-width: 768px) 320px, 80vw" class="mx-auto max-w-80" alt="The logbook on a phone for a sample bakery: the check to do now, a closing clean marked late, then buttons to log cooling and a delivery, and the checks coming up, each with the time it opens." caption="The kitchen’s list: what to do now, what to log, and what is coming up." />
-      <Shot src={outOfRange} sizes="(min-width: 768px) 320px, 80vw" class="mx-auto max-w-80" alt="The logbook on a phone, logging a delivery: a reading is out of range, and the screen asks what was done about it, with four choices: rejected the item and returned it with the driver, told the supplier, discarded the item, or something else." caption="A reading out of range can’t be skipped. The check won’t save until someone records what was done about it." />
-      <div class="md:col-span-2 lg:col-span-1">
-        <h3 class="heading text-lg text-gray-12">Daily log</h3>
-        <section class="mt-3 overflow-x-auto card" aria-label="Daily log, sample data" tabindex="0">
-          <table class="w-full text-left text-sm tabular-nums">
-            <caption class="sr-only">Daily log, sample data from a sample bakery</caption>
-            <thead><tr class="border-b border-gray-a6 text-gray-11">{["Time", "Check", "Reading", "By"].map((h) => <th scope="col" class="px-4 py-3 font-medium">{h}</th>)}</tr></thead>
-            <tbody class="divide-y divide-gray-a6">
-              {log.map(([t, c, v, by, note]) => (
-                <tr>
-                  <td class="px-4 py-3 text-gray-11">{t}</td>
-                  <td class="px-4 py-3 text-gray-12">{c}{note && <span class="block text-sm text-gray-11">{note}</span>}</td>
-                  <td class="px-4 py-3 font-medium text-gray-12">{v}</td>
-                  <td class="px-4 py-3 text-gray-11">{by}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </section>
-        <p class="mt-3 text-sm text-gray-11">Danger zone 4–60 °C. Keep cold food at 4 °C or colder and hot food at 60 °C or hotter. Out of range? The log asks what you did about it.</p>
+  <Section id="screens" title="A sample kitchen to try" intro="Five weeks of made-up records, in your browser. Nothing you type leaves your computer.">
+    <div class="grid items-start gap-10 lg:grid-cols-[minmax(0,0.62fr)_minmax(0,1fr)] [&>*]:min-w-0">
+      <Shot src={kitchen} href={`${sample}#/kitchen`} sizes="(min-width: 768px) 360px, 80vw" class="mx-auto max-w-90" alt="The kitchen screen on a phone: the checks to do now, each with its time. The prep fridge is marked in red to be checked again because it was 6.1 °C, and the soup is 42 minutes late." caption="What the kitchen sees: the checks to do now. A reading out of range asks what was done about it, and for a second check." />
+      <div class="grid gap-10">
+        <Shot src={inspection} href={`${sample}#/inspection`} alt="The Inspection page: ready for an inspector at 88 percent, with one problem still open, then what the last inspection found and since when each point has been fixed." caption="Ready for an inspector? What is still open, and what the last inspection found." />
+        <Shot src={cooling} href={`${sample}#/cooling`} alt="The Cooling page: 15 litres of chicken stock with three readings against the line it must stay under, on track to reach 20 °C by about 13:57, and 36 minutes left." caption="Cooling, drawn as it happens: 60 to 20 °C in 2 hours, then 4 °C within 6 hours in all." />
       </div>
     </div>
   </Section>
@@ -85,9 +63,9 @@ const faq = [
     <div class="grid items-start gap-10 lg:grid-cols-2">
       <div>
         <Checklist items={["Every check with its time, reading, limit, result and the initials of whoever did it.", "Out-of-range readings next to what was done about them, and the recheck.", "Late and missed checks shown, not hidden. Saved entries can’t be edited; corrections are added as new entries.", "Print it, or send it as a PDF. Every record can also be exported as a plain spreadsheet file."]} />
-        <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2"><Button href="/food-safety/sample-inspector-report.pdf" variant="secondary">See a sample report</Button><span class="text-sm text-gray-11">PDF, 10 pages</span></div>
+        <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2"><Button href="/food-safety/sample-inspector-report.pdf" variant="secondary">See a sample report</Button><span class="text-sm text-gray-11">PDF, 7 pages, from the sample kitchen</span></div>
       </div>
-      <Shot src={report} alt="Page 1 of a sample inspector report for a bakery, 19 September to 2 October 2026: 178 entries, 3 out of range, 4 done late, 1 missed check and 1 correction, then each day’s checks with time, reading, limit, result and initials." />
+<Shot src={report} alt="Page 1 of the sample kitchen’s report, 15 to 28 December 2026: 264 checks due, 262 done, 5 late, 2 missed and 3 out of range, then what was done about each reading out of range and what the last inspection found." />
     </div>
   </Section>
 
@@ -137,7 +115,7 @@ const faq = [
         </div>
       ))}
     </dl>
-    <p class="mt-6 max-w-measure text-gray-11" lang="fr"><strong class="font-semibold text-gray-12">En français.</strong> L’application sera offerte en français. Laissez-nous votre nom et nous vous avertirons quand elle le sera.</p>
+    <p class="mt-6 max-w-measure text-gray-11" lang="fr"><strong class="font-semibold text-gray-12">En français.</strong> Le registre est offert en français, à l’écran et à l’impression. Ouvrez la cuisine d’essai et choisissez «&nbsp;Français&nbsp;» en haut de la page.</p>
   </Section>
 
   <Section id="pilot" title="Founding business pilot" intro="We’re looking for ten food businesses to shape the logbook around real kitchens, starting in Prince Edward Island. Founding businesses get the most attention we will ever be able to give." tone="tint">

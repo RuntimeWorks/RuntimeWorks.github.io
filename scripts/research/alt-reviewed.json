@@ -39,26 +39,6 @@
   "reviewed": "2026-11-07",
   "note": "The record runs from the positive result to return to service, as the alt says."
  },
- "The owner’s dashboard on a tablet: today’s counts for on time, late, out of range, still to do and open rechecks, today’s schedule, and a 30-day calendar of checks done out of checks due.": {
-  "image": "app-dashboard",
-  "reviewed": "2026-11-07",
-  "note": "The five counts, the schedule and the 30-day calendar are on screen."
- },
- "The logbook on a phone for a sample bakery: the check to do now, a closing clean marked late, then buttons to log cooling and a delivery, and the checks coming up, each with the time it opens.": {
-  "image": "app-due-list",
-  "reviewed": "2026-11-07",
-  "note": "Rewritten 2026-11-07: adds that the check to do now (closing clean) is marked late."
- },
- "The logbook on a phone, logging a delivery: a reading is out of range, and the screen asks what was done about it, with four choices: rejected the item and returned it with the driver, told the supplier, discarded the item, or something else.": {
-  "image": "app-out-of-range",
-  "reviewed": "2026-11-07",
-  "note": "Rewritten 2026-11-07: the old alt named a 9 °C reading that is not in the picture; now names the four choices that are."
- },
- "Page 1 of a sample inspector report for a bakery, 19 September to 2 October 2026: 178 entries, 3 out of range, 4 done late, 1 missed check and 1 correction, then each day’s checks with time, reading, limit, result and initials.": {
-  "image": "report-page-1",
-  "reviewed": "2026-11-07",
-  "note": "Rewritten 2026-11-07: adds the date range and the five totals printed on the page."
- },
  "The meal planner’s app icon: a white bowl with two leaves on green.": {
   "image": "meal-planner-icon",
   "reviewed": "2026-11-07",
@@ -98,5 +78,30 @@
   "image": "cover-dental-logbook",
   "reviewed": "2026-12-28",
   "note": "The promise, and the Today page with one ready and one locked sterilizer, are on the picture."
+ },
+ "The Today page of a sample kitchen: 12 of 24 checks done, one late, a line of the day with a dot for each check, then three things that need someone: a prep fridge at 6.1 °C, soup 42 minutes late and a certificate with 39 days left.": {
+  "image": "app-today",
+  "reviewed": "2026-12-28",
+  "note": "12 of 24, the late soup, 6.1 °C, 42 min and 39 days are on screen."
+ },
+ "The kitchen screen on a phone: the checks to do now, each with its time. The prep fridge is marked in red to be checked again because it was 6.1 °C, and the soup is 42 minutes late.": {
+  "image": "app-kitchen",
+  "reviewed": "2026-12-28",
+  "note": "Prep fridge in red with 6.1 °C, soup 42 min late, times beside each check."
+ },
+ "The Inspection page: ready for an inspector at 88 percent, with one problem still open, then what the last inspection found and since when each point has been fixed.": {
+  "image": "app-inspection",
+  "reviewed": "2026-12-28",
+  "note": "88 %, one open problem, and the last inspection with its Fixed since dates."
+ },
+ "The Cooling page: 15 litres of chicken stock with three readings against the line it must stay under, on track to reach 20 °C by about 13:57, and 36 minutes left.": {
+  "image": "app-cooling",
+  "reviewed": "2026-12-28",
+  "note": "Chicken stock 15 L, three points, 36 min left, 20 °C by about 13:57."
+ },
+ "Page 1 of the sample kitchen’s report, 15 to 28 December 2026: 264 checks due, 262 done, 5 late, 2 missed and 3 out of range, then what was done about each reading out of range and what the last inspection found.": {
+  "image": "report-sample-page-1",
+  "reviewed": "2026-12-28",
+  "note": "264, 262, 5, 2 and 3 in the head, then the three readings and the last inspection."
  }
 }

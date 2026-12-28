@@ -39,7 +39,7 @@ const fail = (m) => { failures.push(m); console.log(`  FAIL ${m}`) }
 const ok = (m) => console.log(`  ok   ${m}`)
 
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))
-const htmlFiles = walk(dist).filter((f) => f.endsWith(".html") && !f.includes("/dental-logbook/try/")) // the app itself has its own checks: scripts/try-app.mjs
+const htmlFiles = walk(dist).filter((f) => f.endsWith(".html") && !/\/(dental-logbook|food-safety)\/try\//.test(f)) // the apps themselves have their own checks: scripts/try-app.mjs
 const urlOf = (f) => { const r = "/" + path.relative(dist, f).replaceAll(path.sep, "/"); return r.endsWith("/index.html") ? r.slice(0, -10) : r }
 const built = Object.fromEntries(htmlFiles.map((f) => [urlOf(f), fs.readFileSync(f, "utf8")]))
 const pages = Object.keys(built).filter((u) => !/<meta http-equiv="refresh"/.test(built[u])).sort()

@@ -9,6 +9,7 @@ import { CHROME, isEyebrow, pages, read } from "./legacy.mjs"
 const dist = path.resolve(import.meta.dirname, "../dist")
 const REWRITTEN = {
   "/dental-logbook/": "said nothing was built yet; the app works and can be tried on the page (2026-12-28)",
+  "/food-safety/": "showed October's screens and said French was planned; the app has both now and can be tried on the page (2026-12-28)",
   "/": "the company home page, rebuilt to list every product (founder, 2026-11-07)",
   "/mealime-alternative/": "named a closed rival in its title and described an older app; now forwards to /meal-planner/",
   "/torque-trails/": "the car game is not listed as a Boldsand product (founder, 2026-11-07); forwards to /",
