@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://boldsand.com/sitemap-index.xml
+Sitemap: https://boldsand.com/planners/sitemap.xml

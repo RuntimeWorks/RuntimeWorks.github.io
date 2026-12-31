@@ -115,8 +115,21 @@ export const products: Product[] = [
     summary: "Word searches and logic puzzles, free to solve on the page or print, with makers for your own word searches, crosswords and sudoku sheets.",
     audience: "People who like puzzles, and the families, teachers and activity teams who print them",
     href: "https://puzzles.boldsand.com/",
-    cta: "Visit puzzles.boldsand.com",
+    cta: "See the puzzles",
     external: true,
+  },
+  // The same rule as the puzzles: one card, last. The pages are their own repository (~/planner-lead, RuntimeWorks/planners),
+  // served under this address, so the link is written in full: this build has no such page to check it against.
+  {
+    id: "planners",
+    name: "Tablet planners",
+    group: "consumer",
+    status: "Live",
+    category: "Dated planners to write on",
+    summary: "Planners for 2027 made for Supernote, reMarkable and iPad, with every month, week and day a tap away. One month is free to try on your own tablet.",
+    audience: "People who plan by hand on a tablet",
+    href: "https://boldsand.com/planners/",
+    cta: "See the planners",
   },
 ]
 

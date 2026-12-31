@@ -12,8 +12,9 @@ import type { Product } from "../data/brand"
 import { productImages } from "../data/product-images"
 import Status from "./Status.astro"
 
-interface Props { product: Product }
-const { product: p } = Astro.props
+// small: three cards in a row on wide screens, so the stage and the link still fit on one line.
+interface Props { product: Product; small?: boolean }
+const { product: p, small = false } = Astro.props
 const img = productImages[p.id]
 const Arrow = p.external ? ArrowUpRight : ArrowRight
 ---
@@ -23,7 +24,7 @@ const Arrow = p.external ? ArrowUpRight : ArrowRight
       <Image src={img.src} alt={img.alt} widths={[480, 640, 960, 1280]} sizes="(min-width: 1024px) 560px, 100vw" class="h-full w-full object-cover object-top" loading="lazy" />
     </div>
   )}
-  <div class="flex flex-1 flex-col p-6 sm:p-8">
+  <div class:list={["flex flex-1 flex-col p-6 sm:p-8", small && "xl:p-6"]}>
     <h4 class="heading text-h4 text-gray-12">
       <a href={p.href} class="no-underline after:absolute after:inset-0 after:content-[''] focus-visible:outline-none group-focus-within:after:rounded-card group-focus-within:after:outline-2 group-focus-within:after:outline-accent-9">{p.name}{p.external && <span class="sr-only">, on {new URL(p.href).host}</span>}</a>
     </h4>

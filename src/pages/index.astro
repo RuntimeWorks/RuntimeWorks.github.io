@@ -30,8 +30,8 @@ const jsonLd = {
   telephone: brand.phone.tel,
   foundingDate: brand.incorporated.iso,
   address: { "@type": "PostalAddress", streetAddress: brand.address.street, addressLocality: brand.address.city, addressRegion: brand.address.region, postalCode: brand.address.postal, addressCountry: brand.address.country },
-  // Software only: the puzzle site describes itself.
-  makesOffer: products.filter((p) => p.id !== "puzzles").map((p) => ({
+  // Software only: the puzzle site and the planner pages describe themselves.
+  makesOffer: products.filter((p) => p.id !== "puzzles" && p.id !== "planners").map((p) => ({
     "@type": "Offer",
     itemOffered: { "@type": "SoftwareApplication", name: p.name, url: new URL(p.href, brand.url).href, applicationCategory: p.group === "business" ? "BusinessApplication" : "LifestyleApplication", description: p.summary },
   })),
@@ -67,8 +67,8 @@ const commitments = [
             <span class="label rounded-full bg-sand px-2.5 py-0.5 text-gray-11">{lane.tag}</span>
           </div>
           <p class="mt-1 text-gray-11">{lane.note}</p>
-          <div class="mt-6 grid gap-6 md:grid-cols-2">
-            {lane.items.map((p) => <ProductCard product={p} />)}
+          <div class:list={["mt-6 grid gap-6 md:grid-cols-2", lane.items.length === 3 && "xl:grid-cols-3"]}>
+            {lane.items.map((p) => <ProductCard product={p} small={lane.items.length === 3} />)}
           </div>
         </section>
       ))}
