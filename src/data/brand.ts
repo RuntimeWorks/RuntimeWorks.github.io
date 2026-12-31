@@ -12,7 +12,7 @@ export const brand = {
   incorporated: { iso: "2026-08-19", display: "19 August 2026", jurisdiction: "Prince Edward Island, Canada" },
   // Colour inputs for Radix's palette generator (scripts/gen-tokens.ts), all from the brand theme below: accent = the
   // harbour navy; gray = the theme's third ink (a blue grey); light background = paper; dark background = ink.
-  colors: { accent: "#0F2B47", gray: "#56616D", backgroundLight: "#FBF8F2", backgroundDark: "#0C1723", markSand: "#EEE4D1" },
+  colors: { accent: "#0F2B47", gray: "#56616D", backgroundLight: "#FBF8F2", backgroundDark: "#0C1723" },
   // The brand theme the founder approved, read from the old site's own :root (git 5b0fcac, index.html): navy
   // "harbour" bands with sand text, white cards with soft shadows on paper, sand bands, ink for the footer.
   // Founder, 2026-11-07: "the previous theme of boldsand website looked better, the blue and white stuff". Cards keep

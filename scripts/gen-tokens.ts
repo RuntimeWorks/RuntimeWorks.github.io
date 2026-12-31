@@ -97,10 +97,9 @@ ${lightCss}
 
 ${darkCss}
 
-/* The logo's two fixed colours (src/data/brand.ts), the same in both themes; the mark swaps them on dark. */
+/* The logo's navy (src/data/brand.ts), the same in both themes; on dark grounds the mark is white. */
 :root {
   --brand-navy: ${brand.colors.accent};
-  --brand-sand: ${brand.colors.markSand};
 }
 
 /* The brand theme, from the old site (src/data/brand.ts theme). */

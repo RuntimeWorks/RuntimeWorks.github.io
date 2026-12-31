@@ -21,6 +21,7 @@
     "try-app": "node scripts/try-app.mjs",
     "check": "npm run typecheck && npm run test && npm run build && npm run validate && npm run parity && npm run keyboard && npm run try-app && npm run gates && npm run place && npm run research",
     "covers": "tsx scripts/covers.mjs",
+    "share": "node scripts/share.mjs",
     "research": "node scripts/research-gates.mjs"
   },
   "dependencies": {

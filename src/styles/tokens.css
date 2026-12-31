@@ -291,10 +291,9 @@
 }
 }
 
-/* The logo's two fixed colours (src/data/brand.ts), the same in both themes; the mark swaps them on dark. */
+/* The logo's navy (src/data/brand.ts), the same in both themes; on dark grounds the mark is white. */
 :root {
   --brand-navy: #0F2B47;
-  --brand-sand: #EEE4D1;
 }
 
 /* The brand theme, from the old site (src/data/brand.ts theme). */
