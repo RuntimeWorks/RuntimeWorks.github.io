@@ -5,7 +5,7 @@ export const brand = {
   name: "Boldsand",
   legalName: "Boldsand Software Inc.",
   url: "https://boldsand.com",
-  email: "deya@boldsand.com",
+  email: "support@boldsand.com",
   phone: { display: "226\u2011222\u20114274", tel: "+12262224274" },
   // Registered office, as published in Sheets Converter's terms and the Google Play trader details.
   address: { street: "C 505 University Ave", city: "Charlottetown", region: "PE", regionName: "Prince Edward Island", postal: "C1A 9S3", country: "CA" },

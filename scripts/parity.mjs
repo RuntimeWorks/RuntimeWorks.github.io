@@ -20,6 +20,7 @@ const DROPPED = {
   "/tools/florida-spore-test-calculator/": ["@out", "Next spore test due — Florida"], // the result is computed in the browser now; the heading reads "in Florida", no dash (Hallmark gate 19)
   "/food-safety/": ["→ moved stock to walk-in, recheck", "— Deya", "Food businesses · Prince Edward Island"], // the first kept, shown under its check (spacing differs); the sign-off keeps the name without its dash (Hallmark gate 19); the eyebrow repeated the facts beside it (Hallmark gate 63)
   "/dental-logbook/": ["Dental offices · United States and Ontario"], // an eyebrow that repeated the facts beside it (Hallmark gate 63)
+  "/torque-trails/privacy/": ["Last updated: 7 October 2026", "Privacy questions: deya@boldsand.com"], // the address is support@boldsand.com (founder, 2026-12-31), and the policy dates every change
 }
 
 // Section titles replaced by formal ones (founder, 2026-11-07: "everything should have more official titles and

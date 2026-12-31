@@ -6,7 +6,7 @@ heading: "Privacy Policy — Torque Trails"
 noindex: true
 ---
 
-**Last updated: 7 October 2026**
+**Last updated: 31 December 2026**
 
 Torque Trails (Android app `com.boldsand.torquetrails`) is made and published by **Boldsand Software Inc.** ("Boldsand", "we", "us").
 
@@ -60,4 +60,4 @@ The "Last updated" date above changes whenever this policy does. The current ver
 
 ## Contact
 
-Privacy questions: [**deya@boldsand.com**](mailto:deya@boldsand.com)
+Privacy questions: [**support@boldsand.com**](mailto:support@boldsand.com)
