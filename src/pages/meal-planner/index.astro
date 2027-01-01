@@ -1,7 +1,7 @@
 ---
-// The meal planner (no name yet; com.boldsand.nutrition). Words from the app as it stands on 2026-11-07
-// (projects/nutrition-app/HANDOFF.md, START-HERE.md §4.2): a week planned to a budget, diet and allergies, one grocery
-// list, cook mode, nutrients from USDA data. The waitlist wording is the live waitlist page's (2026-10-29).
+// DishCoach (com.boldsand.nutrition), on Google Play since 30 December 2026 in the US and Canada. The address stays
+// /meal-planner/: letters and Google know it. Every fact stands in the store's own text (nutrition app,
+// store/play/listings/en-US) and was checked against the app by the DishCoach session on 30 December 2026.
 import Base from "../../layouts/Base.astro"
 import Hero from "../../components/product/Hero.astro"
 import Section from "../../components/product/Section.astro"
@@ -9,50 +9,49 @@ import Checklist from "../../components/product/Checklist.astro"
 import Faq from "../../components/product/Faq.astro"
 import Button from "../../components/Button.astro"
 import { Image } from "astro:assets"
-import { brand } from "../../data/brand"
-import icon from "../../assets/products/meal-planner-icon.png"
+import icon from "../../assets/products/dishcoach-icon.png"
 
-const join = `mailto:${brand.email}?subject=${encodeURIComponent("Meal planner waitlist")}&body=${encodeURIComponent("Please email me once when the Boldsand meal planner launches.")}`
+const store = "https://play.google.com/store/apps/details?id=com.boldsand.nutrition"
 const faq = [
-  { q: "When can I use it?", a: "It is being built for iPhone and Android. Join the waitlist and we’ll send one email when it launches." },
-  { q: "Where do the numbers come from?", a: "Nutrient values come from USDA FoodData Central, the US Department of Agriculture’s public nutrient database, and the week is checked against the Dietary Guidelines for Americans, 2025–2030." },
-  { q: "What will it cost?", a: "Pricing will be shown in the app before you subscribe." },
-  { q: "Is it medical advice?", a: "No. It shows your intake compared with reference values, as general wellness information. For a medical condition, pregnancy or breastfeeding, check with a doctor or a registered dietitian." },
+  { q: "Where can I get it?", a: "On Google Play, in the US and Canada. There’s no iPhone version yet." },
+  { q: "What does it cost?", a: "After a few questions about how you eat, the app needs DishCoach Pro, a paid subscription. You see the price before you pay, and you can cancel any time in Google Play." },
+  { q: "Can it leave out what I’m allergic to?", a: "You can choose from 21 allergens, such as milk, peanuts and gluten, and leave out foods you don’t like. Always check the food labels too." },
+  { q: "Where do the numbers come from?", a: "Nutrient values come from USDA FoodData Central, the US Department of Agriculture’s public nutrient database." },
+  { q: "Is it medical advice?", a: "No. It’s for planning meals and general wellness. For a medical condition, pregnancy or breastfeeding, check with a doctor or a registered dietitian." },
 ]
 ---
-<Base title="Meal planner: a week of meals to your budget · Boldsand" description="A meal planner from Boldsand that plans the week around your budget, diet and allergies, with one grocery list. Coming soon to iPhone and Android.">
-  <Hero name="Meal planner" promise="A week of meals, planned to your budget." lead="Tell it your budget, how you eat and what you can’t eat. It plans the week and writes one grocery list." status="In development" facts={["An app for iPhone and Android"]}>
+<Base title="DishCoach, a meal planner for Android · Boldsand" description="DishCoach plans the week’s meals, writes the grocery list and shows you how to cook each one. On Google Play in the US and Canada.">
+  <Hero name="DishCoach" promise="A week of meals, planned, with one list to shop from." lead="Say who’s eating, which days you cook and which foods to leave out. You get a week of meals with photos, a recipe for each one and one grocery list." status="On Google Play" facts={["For Android phones", "In the US and Canada"]}>
     <Fragment slot="actions">
-      <Button href={join} variant="light">Join the waitlist</Button>
+      <Button href={store} variant="light">Get it on Google Play</Button>
     </Fragment>
     <div slot="visual" class="grid h-72 place-items-center rounded-card bg-harbour-2 shadow-frame">
-      <Image src={icon} alt="The meal planner’s app icon: a white bowl with two leaves on green." widths={[160, 320]} sizes="160px" loading="eager" class="size-40 rounded-[22%]" />
+      <Image src={icon} alt="DishCoach’s logo: orange slices inside a white letter C, on green." widths={[160, 320]} sizes="160px" loading="eager" class="size-40 rounded-[22%]" />
     </div>
   </Hero>
 
   <Section id="what" title="Features">
     <div class="grid gap-10 lg:grid-cols-2">
       <Checklist items={[
-        { title: "Your week, planned", text: "Meals that fit your budget, your diet and every allergy you choose." },
-        { title: "One grocery list", text: "Only what the week needs. It asks which cupboard foods you already have." },
+        { title: "Your week, planned", text: "Dinners only, or breakfast, lunch, dinner and snacks, for one person or the whole family. Swap a meal, move it, or keep the ones you like and plan the rest again." },
+        { title: "One grocery list", text: "By aisle, in amounts you can buy. Take off what you already have at home and share the list with your family." },
       ]} />
       <Checklist items={[
-        { title: "Cook one step at a time", text: "Each step on its own screen, with timers named for what they time." },
-        { title: "Numbers you can check", text: "Calories, protein, carbs and fat for every meal, from USDA food data." },
+        { title: "Cook one step at a time", text: "Each step on its own, with timers. Change the servings and the amounts change with them." },
+        { title: "Numbers for every meal", text: "Calories, protein, carbs, fat and fiber, day by day." },
       ]} />
     </div>
+    <p class="mt-10 max-w-measure">More than 1,400 meals with photos, over 450 of them ready in 30 minutes or less.</p>
   </Section>
 
   <Section id="faq" title="Frequently asked questions" tone="tint">
     <Faq items={faq} />
   </Section>
 
-  <section id="join" aria-labelledby="join-h" class="mx-auto mt-section max-w-page px-gutter">
+  <section id="get" aria-labelledby="get-h" class="mx-auto mt-section max-w-page px-gutter">
     <div class="rounded-card bg-harbour p-8 text-on-harbour sm:p-12">
-      <h2 id="join-h" class="heading text-h2">Join the waitlist</h2>
-      <p class="mt-3 max-w-measure">Send us an email and we’ll write back once, on launch day.</p>
-      <div class="mt-8"><Button href={join} variant="light">Join the waitlist</Button></div>
-      <p class="mt-6 max-w-measure text-sm">Or write to {brand.email}. By emailing us you ask to hear when the app launches. We use your address only for that, and you can reply “stop” at any time to be removed.</p>
+      <h2 id="get-h" class="heading text-h2">Plan next week’s dinners</h2>
+      <div class="mt-8"><Button href={store} variant="light">Get it on Google Play</Button></div>
     </div>
   </section>
 </Base>

@@ -27,7 +27,7 @@ export const brand = {
   },
 } as const
 
-export type Status = "Live" | "Pilot open" | "In development"
+export type Status = "Live" | "On Google Play" | "Pilot open" | "In development"
 export type Group = "business" | "consumer"
 
 export interface Product {
@@ -95,12 +95,12 @@ export const products: Product[] = [
   },
   {
     id: "meal-planner",
-    name: "Meal planner",
+    name: "DishCoach",
     group: "consumer",
-    status: "In development",
-    category: "Meal planning and grocery lists",
-    summary: "Plans a household’s week of meals within its budget, diet and allergies, with nutrient values from USDA FoodData Central and one grocery list.",
-    audience: "Households on iPhone and Android",
+    status: "On Google Play",
+    category: "Meal planner app",
+    summary: "Plans a week of meals around who’s eating and what they leave out, and writes one grocery list.",
+    audience: "Households in the US and Canada, on Android",
     href: "/meal-planner/",
     cta: "Product overview",
   },

@@ -19,10 +19,10 @@
   "reviewed": "2026-11-07",
   "note": "Heading, promise and the dashboard match the cover (remade 2026-11-07 after the hero button was renamed)."
  },
- "The meal planner page: “A week of meals, planned to your budget”, beside the app’s icon.": {
+ "DishCoach’s page: “A week of meals, planned, with one list to shop from”, beside its logo.": {
   "image": "cover-meal-planner",
-  "reviewed": "2026-11-07",
-  "note": "Heading, promise and the app icon match."
+  "reviewed": "2027-01-01",
+  "note": "Heading, promise and the logo match the cover (remade 2027-01-01)."
  },
  "The spore test (BI) log as it prints on US Letter, landscape: office, sterilizer and month at the top, then rows for the date placed, sterilizer, cycle type, load, BI product and lot, control, date read, result, who read it and the action if it failed.": {
   "image": "tool-spore-test-log",
@@ -39,10 +39,10 @@
   "reviewed": "2026-11-07",
   "note": "The record runs from the positive result to return to service, as the alt says."
  },
- "The meal planner’s app icon: a white bowl with two leaves on green.": {
-  "image": "meal-planner-icon",
-  "reviewed": "2026-11-07",
-  "note": "White bowl, two pale leaves, green field."
+ "DishCoach’s logo: orange slices inside a white letter C, on green.": {
+  "image": "dishcoach-icon",
+  "reviewed": "2027-01-01",
+  "note": "Six orange slices inside a white C, green field; the soft version the store shows."
  },
  "PurchaseRow reading sample purchase order 4500018723 from Northgate: four lines with item, UPC, quantity, unit price and amount, an order total of $2,784.00, marked ready to answer, beside controls for the ship date, carrier and how many of each line ship.": {
   "image": "purchaserow-order",
