@@ -29,6 +29,3 @@ export function find(dishes: readonly Dish[], q: string): Dish[] {
     .sort((a, b) => b.whole - a.whole || a.d.words.length - b.d.words.length || (a.d.title < b.d.title ? -1 : 1))
     .map((x) => x.d)
 }
-
-/** The same words as a Google search inside Mealime's recipes, for what the list doesn't hold. */
-export const googleFor = (q: string) => `https://www.google.com/search?q=${encodeURIComponent(`site:mealime.com/recipes ${q.trim()}`.trim())}`

@@ -1,7 +1,7 @@
 import fs from "node:fs"
 import path from "node:path"
 import { describe, expect, test } from "vitest"
-import { dish, find, googleFor, stem, typedWords } from "../src/lib/mealime"
+import { dish, find, stem, typedWords } from "../src/lib/mealime"
 
 const lines = fs.readFileSync(path.resolve(import.meta.dirname, "../public/meal-planner/mealime-closed/recipes.txt"), "utf8").trim().split("\n")
 const dishes = lines.map(dish)
@@ -43,8 +43,8 @@ describe("the search", () => {
     expect(dish("orange-tofu-gf 1").title).toBe("Orange tofu (gluten-free)")
     expect(find(dishes, "gluten free pasta").every((d) => d.words.includes("gluten"))).toBe(true)
   })
-  test("odd letters do no harm in the Google address", () => {
-    expect(googleFor('a"&b=c')).toBe("https://www.google.com/search?q=site%3Amealime.com%2Frecipes%20a%22%26b%3Dc")
+  test("odd letters do no harm", () => {
     expect(stem("glass")).toBe("glass")
+    expect(find(dishes, '"&=<b>')).toEqual(find(dishes, "b"))
   })
 })

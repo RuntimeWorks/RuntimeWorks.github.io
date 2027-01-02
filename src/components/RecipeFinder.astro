@@ -1,6 +1,6 @@
 ---
 // "Find your recipe": searches Mealime's recipe names on the page (src/lib/mealime.ts). The list is fetched from this
-// site when the box is first used. Without script the same words go to Google, inside Mealime's recipes.
+// site when the box is first used. Mealime's own search, with photos, is the second way and the one without script.
 interface Props { count: number }
 const { count } = Astro.props
 ---
@@ -14,25 +14,24 @@ const { count } = Astro.props
   </p>
   <p class="mt-4 font-medium text-gray-12" role="status" aria-live="polite" data-said hidden></p>
   <ul class="mt-2 divide-y divide-line" data-found hidden></ul>
-  <p class="mt-4 text-gray-11" data-else hidden>Not the one? <a class="font-medium text-accent-11 underline underline-offset-4 hover:text-gray-12" data-google href="https://www.google.com/search?q=site%3Amealime.com%2Frecipes">Search Mealime’s recipes in Google</a></p>
-  <noscript><p class="mt-4"><a class="font-medium text-accent-11 underline underline-offset-4" href="https://www.google.com/search?q=site%3Amealime.com%2Frecipes">Search Mealime’s recipes in Google</a></p></noscript>
+  <p class="mt-4 text-gray-11" data-else hidden>Not the one? <a class="font-medium text-accent-11 underline underline-offset-4 hover:text-gray-12" href="https://www.mealime.com/recipes">Search on Mealime’s own page</a>, with photos</p>
+  <noscript><p class="mt-4"><a class="font-medium text-accent-11 underline underline-offset-4" href="https://www.mealime.com/recipes">Search on Mealime’s own page</a></p></noscript>
 </div>
 
 <script>
-  import { dish, find, googleFor, type Dish } from "../lib/mealime"
+  import { dish, find, type Dish } from "../lib/mealime"
   const root = document.querySelector<HTMLElement>("[data-finder]")
   const $ = <T extends HTMLElement>(s: string) => root!.querySelector<T>(s)!
   if (root) {
-    const box = $<HTMLInputElement>("#dish"), said = $("[data-said]"), list = $("[data-found]"), other = $("[data-else]"), google = $<HTMLAnchorElement>("[data-google]")
+    const box = $<HTMLInputElement>("#dish"), said = $("[data-said]"), list = $("[data-found]"), other = $("[data-else]")
     const MANY = 12, FEW = 8 // up to twelve are all shown; of more, the first eight
     let dishes: Promise<Dish[]> | null = null
     const load = () => (dishes ??= fetch("/meal-planner/mealime-closed/recipes.txt").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.text() }).then((t) => t.trim().split("\n").map(dish)))
     const draw = async () => {
       const q = box.value
-      google.href = googleFor(q)
       if (q.trim().length < 2) { said.hidden = list.hidden = other.hidden = true; return }
       let all: Dish[]
-      try { all = await load() } catch { dishes = null; said.textContent = "The list didn’t load. Search Mealime’s recipes in Google instead."; said.hidden = other.hidden = false; list.hidden = true; return }
+      try { all = await load() } catch { dishes = null; said.textContent = "The list didn’t load. Mealime’s own page has a search too."; said.hidden = other.hidden = false; list.hidden = true; return }
       if (box.value !== q) return // typed on meanwhile
       const got = find(all, q)
       said.textContent = got.length === 0 ? `None of the ${root.dataset.count} dishes in our list has those words.` : got.length === 1 ? "1 recipe" : got.length > MANY ? `${got.length} recipes. The first ${FEW}:` : `${got.length} recipes`
