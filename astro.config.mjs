@@ -18,10 +18,10 @@ export default defineConfig({
       directives: ["default-src 'self'", "img-src 'self' data:", "font-src 'self'", "base-uri 'self'", "form-action 'self'", "object-src 'none'"],
     },
   },
-  // The old waitlist page named a closed rival in its title; its address now leads to the meal planner's own page
-  // (Astro writes a redirect page with a canonical link, which GitHub Pages can serve).
+  // The old waitlist page's address leads to the page for people whose planner closed (Astro writes a redirect page with
+  // a canonical link, which GitHub Pages can serve).
   redirects: {
-    "/mealime-alternative/": "/meal-planner/",
+    "/mealime-alternative/": "/meal-planner/mealime-closed/",
     // The car game is not listed as a Boldsand product (founder, 2026-11-07); its privacy policy stays at
     // /torque-trails/privacy/, which the app links to.
     "/torque-trails/": "/",

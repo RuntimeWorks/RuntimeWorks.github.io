@@ -1,0 +1,133 @@
+---
+// For people whose meal planner closed (Mealime, 21 October 2026). We make one of the planners named here, and the page
+// says so at the top. Every fact was read or tried on `checked`; the sources stand at the end of the page. Prices and
+// phones: each maker's own page or its store page. The recipe list: scripts/mealime-list.mjs (run it with --try weekly).
+import Base from "../../../layouts/Base.astro"
+import Hero from "../../../components/product/Hero.astro"
+import Section from "../../../components/product/Section.astro"
+import Checklist from "../../../components/product/Checklist.astro"
+import Faq from "../../../components/product/Faq.astro"
+import Button from "../../../components/Button.astro"
+import RecipeFinder from "../../../components/RecipeFinder.astro"
+
+const checked = { iso: "2027-01-02", text: "January 2, 2027" }
+const inSitemap = 3291
+const inList = 2683
+const store = "https://play.google.com/store/apps/details?id=com.boldsand.nutrition"
+const hub = "https://www.safeway.com/meal-plans-recipes/guest"
+
+// What people want first, the app second, so a reader finds their own case. Free ones lead.
+const planners = [
+  { want: "You want Mealime’s own recipes", name: "Meals Hub", href: hub, text: "From the team that made Mealime, inside the apps and websites of Safeway and other US stores.", price: "Free", phones: "iPhone, Android, web" },
+  { want: "You want a free planner", name: "Samsung Food", href: "https://samsungfood.com/meal-planner/", text: "You choose the recipes for each day and it makes the grocery list. The free version has ads.", price: "Free. Food+ is $6.99 a month or $59.99 a year", phones: "iPhone, Android, web" },
+  { want: "You want the week picked for you", name: "DishCoach", ours: true, href: "/meal-planner/", text: "You say who’s eating and what they leave out. It picks the meals and writes one grocery list, and you swap what you don’t like.", price: "$9.99 a month or $39.99 a year", phones: "Android, in the US and Canada" },
+  { want: "You want it priced at your US store", name: "TapCook", href: "https://play.google.com/store/apps/details?id=com.testmaxx.reelchef", text: "Plans dinners to a weekly budget and prices the list at the store you choose. US stores only.", price: "$9.99 a month or $29.99 a year", phones: "iPhone, Android" },
+  { want: "You want a new menu every week", name: "eMeals", href: "https://emeals.com/", text: "Sends a dinner plan each week in the eating style you choose. You tap the meals you want.", price: "$59.99 a year, 14 days free", phones: "iPhone, Android" },
+  { want: "You cook from your own recipes", name: "Plan to Eat", href: "https://www.plantoeat.com/", text: "You save recipes from anywhere, drag them onto a calendar, and the list follows.", price: "$5.95 a month or $49 a year, 14 days free", phones: "iPhone, Android, web" },
+  { want: "You collect a lot of recipes", name: "Paprika 4", href: "https://www.paprikaapp.com/", text: "A recipe box first, with a meal calendar and grocery lists beside it.", price: "Free for 50 recipes, then $14.99 a year", phones: "iPhone, iPad, Android, Mac, Windows" },
+  { want: "You mostly need one shared list", name: "AnyList", href: "https://www.anylist.com/", text: "A grocery list two people can tick off at once. The meal calendar is in the paid version.", price: "Free list. Complete is $9.99 a year, or $14.99 for a household", phones: "iPhone, Android" },
+]
+
+const faq = [
+  { q: "Can I get my Mealime favorites or meal plans back?", a: "No. Mealime’s notice says all personal data would be deleted when the app shut down, and it names no way to export it. The recipes themselves are still on Mealime’s website, so you can look up the ones you remember." },
+  { q: "Will Mealime charge me again?", a: "Its notice says Pro subscribers wouldn’t be charged again. If you want to be sure, open your subscriptions in the App Store or Google Play and check that Mealime isn’t listed as active." },
+  { q: "Can I still download Mealime?", a: `No. On ${checked.text} it was gone from Google Play and didn’t come up in the US App Store.` },
+  { q: "Does Meals Hub work in Canada?", a: `The website does. We opened it from Canada on ${checked.text} without an account, read full recipes and put one in a plan. The stores behind it are in the US, so you can’t order groceries from it in Canada. Canada’s Safeway stores belong to Sobeys, a different company, and have their own app.` },
+  { q: "Which of these work on an iPhone?", a: "All of them except DishCoach, which is only on Android for now. An iPhone version is being made." },
+]
+
+const sources = [
+  { label: "Mealime’s closing notice", href: "https://www.mealime.com/closing" },
+  { label: "Meals Hub, opened as a guest", href: hub },
+  { label: "Samsung Food’s plans", href: "https://samsungfood.com/food-plus/" },
+  { label: "TapCook on Google Play", href: "https://play.google.com/store/apps/details?id=com.testmaxx.reelchef" },
+  { label: "eMeals’ prices", href: "https://support.emeals.com/portal/en/kb/articles/how-much-does-emeals-cost" },
+  { label: "Plan to Eat’s prices", href: "https://www.plantoeat.com/pricing/" },
+  { label: "Paprika’s news page", href: "https://www.paprikaapp.com/news/" },
+  { label: "AnyList’s versions compared", href: "https://www.anylist.com/features" },
+]
+const link = "font-medium text-accent-11 underline underline-offset-4 hover:text-gray-12"
+const ld = { "@context": "https://schema.org", "@type": "WebPage", name: "Mealime closed: where its recipes are now, and what to use next", url: "https://boldsand.com/meal-planner/mealime-closed/", dateModified: checked.iso, publisher: { "@type": "Organization", name: "Boldsand Software Inc.", url: "https://boldsand.com/" } }
+---
+<Base title="Mealime closed: where its recipes are now, and what to use" description="Mealime ended on October 21, 2026, but its recipe pages still open. Find yours here, see what Meals Hub does without an account, and compare eight planners." jsonLd={ld}>
+  <Hero name="Mealime closed. What now?" promise="The app ended on October 21, 2026, and your saved plans went with it. The recipes didn’t. You can still open them today, free and without an account." facts={[`Checked on ${checked.text}`, "We make DishCoach, one of the eight"]}>
+    <Fragment slot="actions">
+      <Button href="#recipes" variant="light">Find my recipes</Button>
+      <Button href="#planners" variant="ghost">Compare planners</Button>
+    </Fragment>
+  </Hero>
+
+  <Section id="recipes" title="Your recipes are still online" intro={`Mealime’s website still lists ${inSitemap.toLocaleString("en-US")} recipe pages. We opened 50 of them at random, and all 50 had their ingredients and steps.`}>
+    <div class="grid items-start gap-x-16 gap-y-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
+    <RecipeFinder count={inList} />
+    <div class="grid max-w-measure gap-4 lg:pt-8">
+      <h3 class="heading text-xl text-gray-12">Save the ones you love now</h3>
+      <p>Nobody has promised that these pages will stay. Print the recipe or save it as a PDF from your browser.</p>
+      <p>If you already have a recipe app, it can probably save a recipe from its web page. Samsung Food, Plan to Eat, Paprika, AnyList and DishCoach all can, one recipe at a time.</p>
+    </div>
+    </div>
+  </Section>
+
+  <Section id="meals-hub" title="Mealime’s own replacement" tone="tint" intro="It’s called Meals Hub. Mealime’s team runs it, it’s free, and Mealime says all its recipes are there.">
+    <div class="grid gap-10 lg:grid-cols-2">
+      <div>
+        <h3 class="heading text-xl text-gray-12">What we could do without an account</h3>
+        <Checklist class="mt-5" items={["Search the recipes", "Open one with all its ingredients and steps, and print it", "Put it in a plan and change the servings"]} />
+      </div>
+      <div class="grid content-start gap-4">
+        <h3 class="heading text-xl text-gray-12">What to know first</h3>
+        <p class="max-w-measure">To shop for the plan, it asked us to sign in to a Safeway account. Our plan was a list of meals, without days.</p>
+        <p class="max-w-measure">In the phone apps of these stores, tap More, then Meals Hub. You don’t need one of their stores near you to read the recipes.</p>
+        <p><a class={link} href={hub}>Open Meals Hub as a guest</a></p>
+      </div>
+    </div>
+  </Section>
+
+  <Section id="planners" title="Eight planners" intro="Start with what you want from one. Prices are in US dollars.">
+    <ul class="grid gap-6 md:grid-cols-2">
+      {planners.map((p) => (
+        <li class="rise card grid content-start gap-3 p-6">
+          <h3 class="heading text-xl text-gray-12">{p.want}</h3>
+          <p class="text-lg"><a class={`${link} font-semibold`} href={p.href}>{p.name}</a>{p.ours && <span class="text-gray-11"> (our app)</span>}</p>
+          <p class="text-gray-11">{p.text}</p>
+          <dl class="mt-1 grid gap-1 text-sm">
+            <div class="flex gap-2"><dt class="w-20 shrink-0 text-gray-11">Price</dt><dd class="text-gray-12">{p.price}</dd></div>
+            <div class="flex gap-2"><dt class="w-20 shrink-0 text-gray-11">Works on</dt><dd class="text-gray-12">{p.phones}</dd></div>
+          </dl>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <Section id="dishcoach" title="Is DishCoach a good swap?" tone="tint" intro="It’s our app, so here is where it fits and where it doesn’t.">
+    <div class="grid gap-10 lg:grid-cols-2">
+      <div>
+        <h3 class="heading text-xl text-gray-12">It may suit you if</h3>
+        <Checklist class="mt-5" items={["You’d rather swap a few meals than choose them all", "You need to leave foods out: any of 21 allergens, and what you don’t like (still check the labels)", "You want one grocery list for the week, by aisle", "You liked cooking one step at a time"]} />
+      </div>
+      <div class="grid content-start gap-4">
+        <h3 class="heading text-xl text-gray-12">Pick another one if</h3>
+        <ul class="grid max-w-measure list-disc gap-3 pl-5 marker:text-gray-9">
+          <li>You have an iPhone. It runs only on Android for now.</li>
+          <li>You want it free. After a few questions it needs a paid subscription, and you see the price before you pay.</li>
+          <li>You want the groceries ordered for you. It writes the list, and you do the shopping.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-10 flex flex-wrap gap-3">
+      <Button href={store}>See DishCoach on Google Play</Button>
+      <Button href="/meal-planner/" variant="secondary">More about DishCoach</Button>
+    </div>
+  </Section>
+
+  <Section id="faq" title="Questions">
+    <Faq items={faq} />
+  </Section>
+
+  <section aria-labelledby="sources-h" class="mx-auto max-w-page px-gutter pb-section text-sm text-gray-11">
+    <h2 id="sources-h" class="text-base font-semibold text-gray-12">Where this comes from</h2>
+    <p class="mt-2 max-w-measure">We read these pages on <time datetime={checked.iso}>{checked.text}</time>:</p>
+    <ul class="mt-2 flex flex-wrap gap-x-6 gap-y-1">{sources.map((s) => <li><a class="inline-flex min-h-8 items-center underline underline-offset-4 hover:text-gray-12" href={s.href}>{s.label}</a></li>)}</ul>
+    <p class="mt-4 max-w-measure">Mealime, Meals Hub and the other app names belong to their owners. We have no connection with them. Something wrong or out of date? Write to <a class="underline underline-offset-4 hover:text-gray-12" href="mailto:support@boldsand.com">support@boldsand.com</a>.</p>
+  </section>
+</Base>

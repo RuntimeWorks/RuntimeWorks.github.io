@@ -1,0 +1,46 @@
+---
+// "Find your recipe": searches Mealime's recipe names on the page (src/lib/mealime.ts). The list is fetched from this
+// site when the box is first used. Without script the same words go to Google, inside Mealime's recipes.
+interface Props { count: number }
+const { count } = Astro.props
+---
+<div class="rise card p-5 sm:p-8" data-finder data-count={count.toLocaleString("en-US")}>
+  <label for="dish" class="heading block text-xl text-gray-12">Find a Mealime recipe</label>
+  <p id="dish-hint" class="mt-2 text-gray-11">Type a word or two you remember. What you type stays on this page.</p>
+  <input id="dish" name="dish" type="search" autocomplete="off" enterkeyhint="search" aria-describedby="dish-hint" class="mt-4 min-h-12 w-full rounded-control border border-gray-9 bg-background px-4 text-lg text-gray-12" />
+  <p class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-gray-11" data-try>
+    Try:
+    {["orange tofu", "lemon chicken", "black bean soup"].map((w) => <button type="button" data-word={w} class="inline-flex min-h-11 items-center font-medium text-accent-11 underline underline-offset-4 hover:text-gray-12">{w}</button>)}
+  </p>
+  <p class="mt-4 font-medium text-gray-12" role="status" aria-live="polite" data-said hidden></p>
+  <ul class="mt-2 divide-y divide-line" data-found hidden></ul>
+  <p class="mt-4 text-gray-11" data-else hidden>Not the one? <a class="font-medium text-accent-11 underline underline-offset-4 hover:text-gray-12" data-google href="https://www.google.com/search?q=site%3Amealime.com%2Frecipes">Search Mealime’s recipes in Google</a></p>
+  <noscript><p class="mt-4"><a class="font-medium text-accent-11 underline underline-offset-4" href="https://www.google.com/search?q=site%3Amealime.com%2Frecipes">Search Mealime’s recipes in Google</a></p></noscript>
+</div>
+
+<script>
+  import { dish, find, googleFor, type Dish } from "../lib/mealime"
+  const root = document.querySelector<HTMLElement>("[data-finder]")
+  const $ = <T extends HTMLElement>(s: string) => root!.querySelector<T>(s)!
+  if (root) {
+    const box = $<HTMLInputElement>("#dish"), said = $("[data-said]"), list = $("[data-found]"), other = $("[data-else]"), google = $<HTMLAnchorElement>("[data-google]")
+    const MANY = 12, FEW = 8 // up to twelve are all shown; of more, the first eight
+    let dishes: Promise<Dish[]> | null = null
+    const load = () => (dishes ??= fetch("/meal-planner/mealime-closed/recipes.txt").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.text() }).then((t) => t.trim().split("\n").map(dish)))
+    const draw = async () => {
+      const q = box.value
+      google.href = googleFor(q)
+      if (q.trim().length < 2) { said.hidden = list.hidden = other.hidden = true; return }
+      let all: Dish[]
+      try { all = await load() } catch { dishes = null; said.textContent = "The list didn’t load. Search Mealime’s recipes in Google instead."; said.hidden = other.hidden = false; list.hidden = true; return }
+      if (box.value !== q) return // typed on meanwhile
+      const got = find(all, q)
+      said.textContent = got.length === 0 ? `None of the ${root.dataset.count} dishes in our list has those words.` : got.length === 1 ? "1 recipe" : got.length > MANY ? `${got.length} recipes. The first ${FEW}:` : `${got.length} recipes`
+      list.replaceChildren(...got.slice(0, got.length > MANY ? FEW : MANY).map((d) => { const li = document.createElement("li"), a = document.createElement("a"); a.href = d.url; a.textContent = d.title; a.className = "flex min-h-12 items-center py-2 font-medium text-accent-11 underline-offset-4 hover:underline"; li.append(a); return li }))
+      list.hidden = got.length === 0; said.hidden = other.hidden = false
+    }
+    box.addEventListener("focus", () => void load().catch(() => { dishes = null }), { once: true })
+    box.addEventListener("input", () => void draw())
+    for (const b of root.querySelectorAll<HTMLButtonElement>("[data-word]")) b.addEventListener("click", () => { box.value = b.dataset.word!; void draw(); box.focus() })
+  }
+</script>

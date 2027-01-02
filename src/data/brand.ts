@@ -112,7 +112,7 @@ export const products: Product[] = [
     group: "consumer",
     status: "Live",
     category: "Large-print puzzles to solve or print",
-    summary: "Word searches and logic puzzles, free to solve on the page or print, with makers for your own word searches, crosswords and sudoku sheets.",
+    summary: "Word searches and logic puzzles, free to solve on the page or print, with the answers.",
     audience: "People who like puzzles, and the families, teachers and activity teams who print them",
     href: "https://puzzles.boldsand.com/",
     cta: "See the puzzles",
